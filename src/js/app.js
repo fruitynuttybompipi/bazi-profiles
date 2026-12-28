@@ -1314,7 +1314,7 @@
     }
     const xs = r.interactions.filter((i) => i.why.some((w) => w.p === pal && w.part === part));
     xs.length &&
-      (html += `<p><b>Interacts with:</b></p><ul>${xs.map((i) => `<li class="${(i.tone === "good", "")}">${esc(i.title)}</li>`).join("")}</ul>`);
+      (html += `<p><b>Interacts with:</b></p><ul>${xs.map((i) => `<li>${esc(i.title)}</li>`).join("")}</ul>`);
     const box = $("cellInfo");
     (box.innerHTML = closeBtn + html),
       (box.hidden = !1),

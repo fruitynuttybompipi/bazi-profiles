@@ -728,7 +728,7 @@
    "].zh}</b> （${{main:\"本气\",middle:\"中气\",residual:\"余气\"}[h.role]}） · ${GOD_ZH[h"
   ],
   [
-   "`<li class=\"${i.tone,\"\"}\">${esc",
+   "`<li>${esc",
    "`<li class=\"${i.tone===\"good\",\"\"}\">${esc"
   ],
   [
