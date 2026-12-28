@@ -1,0 +1,1189 @@
+{
+ "engine": [
+  [
+   "b,palace,label:STEMS[s].py+\" \"+BRANCHES[b].py,zh:zh2}}",
+   "b,palace,label:zh2,zh:zh2}}"
+  ],
+  [
+   "(uncertain.length>1?\" pillars depend\":\" pillar depends\")+\" on the birth time. Shown for 12:00 noon.\"),",
+   "(uncertain.length>1,\"柱取决于\")+\"出生时间。暂按中午12:00显示。\"),"
+  ],
+  [
+   ":STEMS[s].py+\" \"+BRANCHES[br].py,zh:STEMS[s",
+   ":STEMS[s].zh+BRANCHES[br].zh,zh:STEMS[s"
+  ],
+  [
+   "el,W.stem,p.palace+\" stem\");const hid",
+   "el,W.stem,{year:\"年\",month:\"月\",day:\"日\",hour:\"时\"}[p.palace]+\"干\");const hid"
+  ],
+  [
+   ",0)*f,p.palace+\" branch (frame)\"):hid.",
+   ",0)*f,{year:\"年\",month:\"月\",day:\"日\",hour:\"时\"}[p.palace]+\"支（成局）\"):hid."
+  ],
+  [
+   "[i]*f,p.palace+\" branch (\"+[\"main\",",
+   "[i]*f,{year:\"年\",month:\"月\",day:\"日\",hour:\"时\"}[p.palace]+\"支（\"+[\"本气\","
+  ]
+ ],
+ "rules": [
+  [
+   "E.BRANCHES,EL=E.ELEMENTS,EL_ZH=[\"木\",",
+   "E.BRANCHES,EL=[\"木\",\"火\",\"土\",\"金\",\"水\"],EL_ZH=[\"木\","
+  ],
+  [
+   "name,godTxt=k=>`${godName(k)} (${GOD_ZH[k]})`,elTxt=i=>`${EL[i]} ${EL_ZH[i]}`,roleEl=(dmEl,",
+   "name,godTxt=k=>GOD_ZH[k],elTxt=i=>EL[i],roleEl=(dmEl,"
+  ],
+  [
+   "===x.el);d===1&&(root||mon)?plain+=` They sit side by side (正合), and ${root",
+   "===x.el);if(d===1&&(root||mon))plain+=`两干相邻（正合），${root"
+  ],
+  [
+   ".el)}.`:(noHua=1,plain+=d",
+   ".el)}。`;else noHua=1,plain+=d"
+  ],
+  [
+   "`:d===2?\" One pillar sits between them (隔合), so the pull is weaker and does not transform.\":\" They sit at opposite ends of the chart (遥合): a distant pull, too weak to transform.\")}}if(x.",
+   "`:d===2?`中间隔着一柱（隔合）：牵引较弱，不会合化。`:`两干分在命局两端（遥合）：距离太远，力量太弱，不能合化。`}}if(x."
+  ],
+  [
+   ".map(b=>`${B[b].animal} ${B[b]",
+   ".map(b=>`${B[b]"
+  ],
+  [
+   "\"身强\",Weak:\"身弱\",\"Balanced, leaning strong\":\"中和偏强\",\"Balanced, leaning weak\":\"中和偏弱\",\"Follow chart (very weak)\":\"从格\"",
+   "\"身强\",Weak:\"身弱\",中和偏强:\"中和偏强\",中和偏弱:\"中和偏弱\",\"从格（极弱）\":\"从格\""
+  ],
+  [
+   ")}. Seasonal state: ${st[0]} ${st[1]}.`,",
+   ")}（季节状态：${st[1]}）。`,"
+  ],
+  [
+   "(x=>`${x.level} root in the ${x.p} branch`).join",
+   "(x=>`${PAL[x.p].name}支有${x.level===\"main\"?\"本气根\":\"余气根\"}`).join"
+  ],
+  [
+   "{text:`Help from stems 得势: ${helpers.length} of ${others.length} other stems are your element or feed it.`,",
+   "{text:`得势：其余${others.length}个天干中，有${helpers.length}个是比劫或印星。`,"
+  ],
+  [
+   ")+1} after the month's solar term, so ${S[chart.siling.",
+   ")+1}天，所以${B[P[1].branch].zh}月由${S[chart.siling."
+  ],
+  [
+   ".stem].el)}) is in charge of the ${B[P[1].branch].zh} month and carries most of its weight.`,why:",
+   ".stem].el)}）司令，月令的力量主要算在它身上。`,why:"
+  ],
+  [
+   ",text=`Chart pattern 格局: ${name} ${zh}. ${about}",
+   ",text=`格局：${zh}。${about}"
+  ],
+  [
+   "})),has=g2=>VS.some(v=>v.g===g2),tied=v=>",
+   "})),has=g=>VS.some(v=>v.g===g),tied=v=>"
+  ],
+  [
+   "stem)),at=g2=>VS.filter(v=>v.g===g2).map(v=>",
+   "stem)),at=g=>VS.filter(v=>v.g===g).map(v=>"
+  ],
+  [
+   "=>`${x.name} (${x.zh}) with the ${x.between.filter(p=>",
+   "=>`与${x.between.filter(p=>"
+  ],
+  [
+   ").join(\" and \")} pillar`).join",
+   ").join(\"和\")}柱${x.zh}`).join"
+  ],
+  [
+   "].zh} ${S[p.stem].py} ${B[p.branch].py}, bringing ${godTxt(sg)} on top and ",
+   "].zh}，天干带来${godTxt(sg)}，地支带来"
+  ],
+  [
+   ".el)}`}, which makes it ${r} (${zhRate[r",
+   ".el)}`}，所以对你来说是${zhRate[r"
+  ],
+  [
+   "nx.zh}, which looks ${rate(nx)}.`),R",
+   "nx.zh}，看起来${zhRate[rate(nx)]}。`),R"
+  ],
+  [
+   "].zh}) looks ${rate(ny)}.`,R.",
+   "].zh}）看起来${zhRate[rate(ny)]}。`,R."
+  ],
+  [
+   "Clash 冲 between your ${x.between.join(\" and \")} branches: traditional reading links clashes with strain on the elements involved (",
+   "${x.between.map(p=>PAL[p].name).join(\"、\")}地支相冲：传统解读认为冲会给相关五行（"
+  ],
+  [
+   ":`Chart pattern 格局: ${pat.name} ${pat.zh}. ${pat.",
+   ":`格局：${pat.zh}。${pat."
+  ],
+  [
+   "=`${stg.name} ${stg.zh}: ${stg.",
+   "=`${stg.zh}：${stg."
+  ],
+  [
+   "${x.name} ${x.zh}`,plain,tone:",
+   "${x.name}`,plain,tone:"
+  ],
+  [
+   "!==rating?`, here from ${rate(pv)} to ${rating}`:\"\"}",
+   "!==rating?`，这里由${{supportive:\"顺\",mixed:\"平\",challenging:\"逆\"}[rate(pv)]}转${{supportive:\"顺\",mixed:\"平\",challenging:\"逆\"}[rating]}`:\"\"}"
+  ]
+ ],
+ "compat": [
+  [
+   "E.BRANCHES,EL=E.ELEMENTS,EL_ZH=RL.EL_ZH",
+   "E.BRANCHES,EL=[\"木\",\"火\",\"土\",\"金\",\"水\"],EL_ZH=RL.EL_ZH"
+  ],
+  [
+   "GOD_ZH,elTxt=i=>`${EL[i]} ${EL_ZH[i]}`,godTxt=k=>`${E.TEN_GODS[k].name} (${GOD_ZH[k]})`,PAL_LIFE={year:",
+   "GOD_ZH,elTxt=i=>EL[i],godTxt=k=>GOD_ZH[k],PAL_LIFE={year:"
+  ],
+  [
+   "} ${t} (${x.zh}).`,pts,dayWhy,",
+   "}${t}。`,pts,dayWhy,"
+  ],
+  [
+   ".b?`both ${x.a} pillars (${PAL_LIFE[x",
+   ".b?`两人的${PZ[x.a]}柱（${PAL_LIFE[x"
+  ],
+  [
+   "nick.A}'s ${x.a} and ${nick.B}'s ${x.b} pillars (${PAL_LIFE[x",
+   "nick.A}的${PZ[x.a]}柱与${nick.B}的${PZ[x.b]}柱（${PAL_LIFE[x"
+  ],
+  [
+   "`${x.name} ${x.zh} ${x.ab",
+   "`${x.name} ${x.ab"
+  ],
+  [
+   ".bb} ${t} (${x.zh}).`,pts,",
+   ".bb}${t}。`,pts,"
+  ],
+  [
+   ")} (${nick.B} is ${godTxt(godBforA)} to ${nick.A}.)`,why:",
+   ")}（对${nick.A}来说，${nick.B}是${godTxt(godBforA)}）。`,why:"
+  ],
+  [
+   ")} (${nick.A} is ${godTxt(godAforB)} to ${nick.B}.)`,why:",
+   ")}（对${nick.B}来说，${nick.A}是${godTxt(godAforB)}）。`,why:"
+  ],
+  [
+   "?\"Both of you are in challenging 10-year luck pillars: be patient with each other; outside pressure is high.\":`Your 10-year luck pillars are ${lr[0]} for ${nick.A} and ${lr[1]} for ${nick.",
+   "?\"你们两人都在逆的大运：对彼此要有耐心；外部压力很大。\":`你们的大运：${ZR[lr[0]]}（${nick.A}），${ZR[lr[1]]}（${nick."
+  ],
+  [
+   ".filter(r=>!/lead-and-support|two captains|Both Day Masters need support/.test(r.text",
+   ".filter(r=>!/一主一辅|两个船长|两人的日主都需要帮扶/.test(r.text"
+  ],
+  [
+   ".b?`both ${x.a} pillars`:`",
+   ".b?`两人的${PZ[x.a]}柱`:`"
+  ],
+  [
+   "nick.A}'s ${x.a} and ${nick.B}'s ${x.b} pillars`;add(",
+   "nick.A}的${PZ[x.a]}柱与${nick.B}的${PZ[x.b]}柱`;add("
+  ],
+  [
+   "`${x.name} ${x.zh} ${x.ab",
+   "`${x.name} ${x.ab"
+  ],
+  [
+   "reasons.filter(r=>/Day Masters (combine|clash)/.test(r.text",
+   "reasons.filter(r=>/日主(相合|相冲)/.test(r.text"
+  ],
+  [
+   "reasons.filter(r=>/chart is rich in|leans towards elements|is neutral for/.test(r.text",
+   "reasons.filter(r=>/的命局富含|的命局偏向|是中性的/.test(r.text"
+  ],
+  [
+   "`${x.name} ${x.zh} between ${nick[parent",
+   "`${x.name}，在${nick[parent"
+  ],
+  [
+   ",hour:\"long-term plans and children\"},VERB={Combination:\"support each other in\",\"Half harmony\":\"pull in the same direction in\",\"Full harmony\":\"pull in the same direction in\",Clash:\"clash over\",Harm:\"quietly irritate each other around\",Punishment:\"put pressure on each other around\",\"Self-punishment\":\"mirror each other's moods around\",Destruction:\"have small breakages around\",\"Arching combination\":\"have a hidden pull around\",\"Hidden combination\":\"have a quiet, behind-the-scenes bond around\"},THEME=",
+   ",hour:\"长远计划与子女\"},PZ={year:\"年\",month:\"月\",day:\"日\",hour:\"时\"},PK={年:\"year\",月:\"month\",日:\"day\",时:\"hour\"},ZR={supportive:\"顺\",mixed:\"平\",challenging:\"逆\"},VERB={六合:\"互相支持\",半合:\"朝同一方向使力\",三合:\"朝同一方向使力\",六冲:\"容易起冲突\",六害:\"暗中互相刺激\",相刑:\"互相施压\",自刑:\"情绪互相影响\",六破:\"容易有小破损\",拱合:\"有暗中的牵引\",暗合:\"有安静的幕后联系\"},THEME="
+  ],
+  [
+   ";let x;if(/Day Masters combine/.test(t))",
+   ";let x;if(/日主相合/.test(t))"
+  ],
+  [
+   "=\"You click naturally: being together feels easy and you often agree without trying.\";else if(/Day Masters clash/.test(t))",
+   "=\"你们天生合拍：在一起很轻松，常常不用努力就意见一致。\";else if(/日主相冲/.test(t))"
+  ],
+  [
+   "=\"Agree how you will decide things before big choices, and argue about the issue, not the person.\";else if(/partner star/.test(t))",
+   "=\"做大决定前先约定怎么决定；吵的是事情，不是人。\";else if(/伴侣星/.test(t))"
+  ],
+  [
+   "\"attraction\",x=m(/To (.+?), the other/),plain=`",
+   "\"attraction\",x=m(/^对(.+?)来说，对方的日主/),plain=`"
+  ],
+  [
+   " sees the other as the \"right type\" of partner.`;else if(/^Spouse palaces/.test(t)||/^Both spouse palaces/.test(t))cat=\"home\",/clash/.test(t)?",
+   "觉得对方是“对的类型”的伴侣。`;else if(/^夫妻宫/.test(t)||/^两人的夫妻宫/.test(t))cat=\"home\",/相冲/.test(t)?"
+  ],
+  [
+   ",tip=\"Give each other personal space and agree house rules early. Avoid making big home decisions in a rush.\"):/hidden friction/.test(t)?",
+   ",tip=\"给彼此个人空间，早点约定家规。不要匆忙做家里的大决定。\"):/暗中摩擦/.test(t)?"
+  ],
+  [
+   ",tip=\"Have a regular, calm check-in so small things do not build up.\"):/test each other/.test(t)?",
+   ",tip=\"定期平静地聊一聊，免得小事累积。\"):/互相考验/.test(t)?"
+  ],
+  [
+   ",tip=\"Say what you expect out loud, and praise more than you correct.\"):/mirror/.test(t)?",
+   ",tip=\"把期望说出来，多称赞少纠正。\"):/情绪互相影响/.test(t)?"
+  ],
+  [
+   ",tip=\"When one of you is low, let the other stay steady rather than follow.\"):/neither combine nor clash/.test(t)?",
+   ",tip=\"一方情绪低落时，另一方要保持稳定，不要跟着低落。\"):/不合也不冲/.test(t)?"
+  ],
+  [
+   "=\"You want the same kind of home life and feel at home with each other.\";else if(/^Career pillars/.test(t))cat=\"rhythm\",/clash/.test(t)?",
+   "=\"你们想要同样的家庭生活，和对方在一起有家的感觉。\";else if(/^事业柱/.test(t))cat=\"rhythm\",/相冲/.test(t)?"
+  ],
+  [
+   ",tip=\"Write down who owns what and agree deadlines up front.\"):/hidden friction/.test(t)?",
+   ",tip=\"写下谁负责什么，事先约定好期限。\"):/暗中摩擦/.test(t)?"
+  ],
+  [
+   ",tip=\"Agree in writing who gets credit for what.\"):/test each other/.test(t)?",
+   ",tip=\"书面约定谁拿什么功劳。\"):/互相考验/.test(t)?"
+  ],
+  [
+   ",tip=\"Keep the pressure on the work, not on each other.\"):/neither/.test(t)?",
+   ",tip=\"把压力放在工作上，不要放在对方身上。\"):/不合也不冲/.test(t)?"
+  ],
+  [
+   "=\"You agree on how work should be done, so things move quickly.\";else if(/chart is rich in what/.test(t))",
+   "=\"你们对工作该怎么做意见一致，所以事情推进得很快。\";else if(/的命局富含/.test(t))"
+  ],
+  [
+   "\"energy\",x=m(/^(.+?)'s chart is rich in what (.+?) needs/),plain=x?",
+   "\"energy\",x=m(/^(.+?)的命局富含(.+?)所需/),plain=x?"
+  ],
+  [
+   ":t;else if(/leans towards elements/.test(t))",
+   ":t;else if(/的命局偏向/.test(t))"
+  ],
+  [
+   "\"energy\",x=m(/^(.+?)'s chart leans towards elements (.+?) should go easy on/),plain=x?",
+   "\"energy\",x=m(/^(.+?)的命局偏向(.+?)应少碰/),plain=x?"
+  ],
+  [
+   ":\"\"}else if(/is neutral for/.test(t))",
+   ":\"\"}else if(/是中性的/.test(t))"
+  ],
+  [
+   "=\"Your charts neither drain nor boost each other much.\";else if(/feeds the other|naturally nurtures/.test(t))",
+   "=\"你们的命局既不太消耗对方，也不太提升对方。\";else if(/生另一方|自然地照顾/.test(t))"
+  ],
+  [
+   "\"roles\",x=m(/feeds the other \\((.+) → (.+)\\):/)||m(/^(.+?) naturally nurtures (.+?) \\(/);const g=x",
+   "\"roles\",x=m(/生另一方（(.+) → (.+)）：/)||m(/^(.+?)自然地照顾(.+?)（/);const g=x"
+  ],
+  [
+   ":\"\"}else if(/Matching Day Masters|Same Day Master element/.test(t))",
+   ":\"\"}else if(/日主相同|日主五行相同/.test(t))"
+  ],
+  [
+   "=\"You see the world in a similar way, so you understand each other quickly.\",(neg||/two captains|stubborn/.test(t))",
+   "=\"你们看世界的方式相似，所以很快就能理解对方。\",(neg||/两个船长|固执/.test(t))"
+  ],
+  [
+   "\"Split areas of ownership so you are not competing for the same ground.\");else if(/control gives useful structure|strong enough that the other's control/.test(t))",
+   "\"划分好各自负责的范围，免得争同一块地盘。\");else if(/带来有用的规矩|对方的克制感觉像是指导/.test(t))"
+  ],
+  [
+   "=\"One of you tends to steer, and the other takes it well.\";else if(/control can feel heavy|can feel controlled/.test(t))",
+   "=\"其中一人倾向于主导，另一人也乐于接受。\";else if(/克制可能让人觉得沉重|觉得被对方控制/.test(t))"
+  ],
+  [
+   "=\"The one who steers should ask more and tell less.\";else if(/stronger Day Master/.test(t))",
+   "=\"主导的一方要多问少命令。\";else if(/的日主较强/.test(t))"
+  ],
+  [
+   "\"Boss: give the report a stretch area to own. Report: push ideas through the boss, not around them.\");else if(/Both Day Masters are strong/.test(t))",
+   "\"上司：给下属一块有挑战性的领域去负责。下属：通过上司推动想法，不要绕过他/她。\");else if(/两人的日主都强/.test(t))"
+  ],
+  [
+   "=\"Divide ownership clearly and respect each other's area.\";else if(/Both Day Masters need support/.test(t))",
+   "=\"清楚划分负责的范围，尊重对方的领域。\";else if(/两人的日主都需要帮扶/.test(t))"
+  ],
+  [
+   "=\"Agree who leads which decisions.\";else if(/career pillar carries Resource/.test(t))",
+   "=\"约定好哪些决定由谁负责。\";else if(/来说带有印星/.test(t))"
+  ],
+  [
+   "\"roles\",x=m(/^(.+?)'s career pillar carries Resource \\(印\\) for (.+?):/),plain=x?",
+   "\"roles\",x=m(/^(.+?)的事业柱对(.+?)来说带有印星/),plain=x?"
+  ],
+  [
+   ":t;else if(/career pillar carries Output/.test(t))",
+   ":t;else if(/来说带有食伤/.test(t))"
+  ],
+  [
+   "\"roles\",x=m(/carries Output \\(食伤\\) for (.+?): /),plain=x?",
+   "\"roles\",x=m(/事业柱对(.+?)来说带有食伤/),plain=x?"
+  ],
+  [
+   "&&(x=m(/^To (.+?), (.+?) is an? (\\w+) star|^To (.+?), (.+?) is a peer|^(.+?) and (.+?) are the same element/))){cat=",
+   "&&(x=m(/^对(.+?)来说，(.+?)是(官杀|印星|食伤|财星)：|^对(.+?)来说，(.+?)是平辈|^(.+?)和(.+?)五行相同/))){cat="
+  ],
+  [
+   "[5],star=x[3]||\"Peer\",S2=",
+   "[5],star={官杀:\"Officer\",印星:\"Resource\",食伤:\"Output\",财星:\"Wealth\"}[x[3]]||\"Peer\",S2="
+  ],
+  [
+   "Officer:[`${other} comes across to ${viewer} as a natural authority: instructions land well and ${viewer} respects the chain of command.",
+   "Officer:[`在${viewer}眼中，${other}有天然的权威：指示容易被接受，${viewer}尊重上下级关系。"
+  ],
+  [
+   "]}[star];/the boss feels pressured/.test(t)?",
+   "]}[star];/上司觉得受到/.test(t)?"
+  ],
+  [
+   "other}'s drive at the work.`):/supports and steadies the boss/.test(t)?",
+   "other}的冲劲引导到工作上。`):/支持并稳住上司/.test(t)?"
+  ],
+  [
+   "\"\")}else if(/child star/.test(t))",
+   "\"\")}else if(/子女星/.test(t))"
+  ],
+  [
+   "\"care\",x=m(/^To (.+?), (.+?)'s Day Master/),plain=x?",
+   "\"care\",x=m(/^对(.+?)来说，(.+?)的日主/),plain=x?"
+  ],
+  [
+   ":t;else if(/Resource star 印: a protective/.test(t))",
+   ":t;else if(/是印星：保护、支持孩子/.test(t))"
+  ],
+  [
+   "\"care\",x=m(/^To (.+?), (.+?) is a Resource/),plain=x?",
+   "\"care\",x=m(/^对(.+?)来说，(.+?)是印星/),plain=x?"
+  ],
+  [
+   ":t;else if(/children palace/.test(t))",
+   ":t;else if(/子女宫/.test(t))"
+  ],
+  [
+   "\"Keep promises small and steady; consistency matters more than big gestures. Give room to grow.\");else if(/luck pillars|10-year luck/.test(t))",
+   "\"承诺要小而稳定；持之以恒比大动作更重要。给孩子成长的空间。\");else if(/大运/.test(t))"
+  ],
+  [
+   "if(cat=\"timing\",/^Both .* supportive/.test(t))",
+   "if(cat=\"timing\",/^你们两人都在顺/.test(t))"
+  ],
+  [
+   "=\"You are both in a good decade right now, so this is a good time to build something together.\";else if(/^Both .* challenging/.test(t))",
+   "=\"你们现在都在好的大运，正适合一起建立些什么。\";else if(/^你们两人都在逆/.test(t))"
+  ],
+  [
+   "if(x=m(/are (\\w+) for (.+?) and (\\w+) for (.+?):/)){const rank={supportive:2,mixed:1,challenging:0},[,",
+   "if(x=m(/大运：(顺|平|逆)（(.+?)），(顺|平|逆)（(.+?)）：/)){const rank={顺:2,平:1,逆:0},[,"
+  ],
+  [
+   "if(x=m(/^(.+?) [^\\s]+ (\\S+)–(\\S+) between (?:both (\\w+) pillars|(.+?)'s (\\w+) and (.+?)'s (\\w+) pillars)/)){cat=type===\"family\"&&(/family palaces/.test(t)||/both year/.test(t))",
+   "if(x=m(/^(\\S+) (\\S+)–(\\S+)，在(?:两人的(年|月|日|时)柱|(.+?)的(年|月|日|时)柱与(.+?)的(年|月|日|时)柱)/)){cat=type===\"family\"&&(/家庭宫/.test(t)||/两人的年柱/.test(t))"
+  ],
+  [
+   ")||\"Combination\",pa=x[4]||x[6],pb=x[4]||x[8],areas=pa===",
+   ")||\"六合\",pa=PK[x[4]||x[6]],pb=PK[x[4]||x[8]],areas=pa==="
+  ],
+  [
+   ";plain=`You ${VERB[kind]} ${areas}.`,neg&&(tip={Clash:`Expect open friction around ${areas}. Plan for it, and don't make big calls in that area when tempers are up.`,Harm:'Hurt feelings here tend to go unsaid. Ask \"is something bothering you?\" early.',Punishment:\"Lower the bar a little: you hold each other to high standards here.\",\"Self-punishment\":\"When one of you is down, the other should stay steady rather than follow.\",Destruction:\"Small slips add up here. Double-check plans and keep small promises.\"}[kind]",
+   ";plain=`在${areas}方面，你们${VERB[kind]}。`,neg&&(tip={六冲:`在${areas}方面会有公开的摩擦。提前做好准备，情绪激动时不要在这方面做大决定。`,六害:\"这里受的伤往往不会说出口。早点问一句“是不是有什么事让你不开心？”\",相刑:\"放低一点要求：你们在这方面对彼此标准很高。\",自刑:\"一方情绪低落时，另一方要保持稳定，不要跟着低落。\",六破:\"这里的小失误会累积。仔细确认计划，小承诺也要做到。\"}[kind]"
+  ],
+  [
+   "].map(e=>E.ELEMENTS[e]).join",
+   "].map(e=>EL[e]).join"
+  ],
+  [
+   "items.filter(i=>/^Over time, .+ tires .+ out\\.$/.test(i.plain",
+   "items.filter(i=>/^时间长了，.+的能量会让.+觉得累。$/.test(i.plain"
+  ],
+  [
+   "${who} are ${verdict} ${LEAD}.`+(strengths",
+   "${who}${LEAD}${verdict}。`+(strengths"
+  ]
+ ],
+ "store": [],
+ "timing": [
+  [
+   "E.BRANCHES,EL=E.ELEMENTS,EL_ZH=RL.EL_ZH",
+   "E.BRANCHES,EL=[\"木\",\"火\",\"土\",\"金\",\"水\"],EL_ZH=RL.EL_ZH"
+  ],
+  [
+   "),elTxt=i=>`${EL[i]} ${EL_ZH[i]}`,godTxt=k=>`${E.TEN_GODS[k].name} (${GOD_ZH[k]})`,NOBLE={0:",
+   "),elTxt=i=>EL[i],godTxt=k=>GOD_ZH[k],NOBLE={0:"
+  ],
+  [
+   "st.name} ${st.zh} in your ${where.length>1?where.slice(0,-1).join(\", \")+\" and \"+where[where.length-1]:where[0]} pillar${where.length>1?\"s\":\"\"}: ${st.meaning",
+   "st.name}在你的${where.map(p=>RL.PAL[p].name).join(\"、\")}柱：${st.meaning"
+  ],
+  [
+   "].name} ${STAR[k].zh} ${key===\"annual\"?\"year\":",
+   "].name}${key===\"annual\"?\"年\":"
+  ],
+  [
+   "`Year, decade and your chart complete a full frame ${fr.zh} of ${E.ELEMENTS[fr.el]} ${RL.EL_ZH",
+   "`流年、大运与命局合成${fr.zh}${RL.EL_ZH"
+  ],
+  [
+   "sg].name} ${GOD_ZH[v.sg]} on top`,\"More responsibility, scrutiny or pressure from above.\",ws,",
+   "sg].name}`,\"更多责任、审视或来自上面的压力。\",ws,"
+  ],
+  [
+   "sg].name} ${GOD_ZH[v.sg]} on top`,weakDM?\"Money opportunities, but they take a lot of energy.\":",
+   "sg].name}`,weakDM?\"有赚钱机会，但要花很多力气。\":"
+  ],
+  [
+   "v.sg].name} ${GOD_ZH[v.sg]} on top`,\"Spending, sharing or competing for money.\",",
+   "v.sg].name}`,\"花钱、分钱或为钱竞争。\","
+  ],
+  [
+   "v.sg].name} ${GOD_ZH[v.sg]} on top`,\"Good conditions for learning if you choose to.\",",
+   "v.sg].name}`,\"如果你想学习，条件不错。\","
+  ],
+  [
+   "].name} ${GOD_ZH[sg]} month: good for ${GOOD_FOR[sg][0",
+   "].name}月：适合${GOOD_FOR[sg][0"
+  ]
+ ],
+ "extras": [
+  [
+   "E.BRANCHES,EL=E.ELEMENTS,pad=n=>String",
+   "E.BRANCHES,EL=[\"木\",\"火\",\"土\",\"金\",\"水\"],pad=n=>String"
+  ],
+  [
+   "strength becomes ${r.strength.verdict.toLowerCase()}`);const",
+   "旺衰变为${r.strength.zh}`);const"
+  ],
+  [
+   "strength:r.strength.verdict,strengthZh:r.strength",
+   "strength:r.strength.zh,strengthZh:r.strength"
+  ],
+  [
+   ":S[s].py+\" \"+B[b].py,nayin:nayin(s",
+   ":S[s].zh+B[b].zh,nayin:nayin(s"
+  ]
+ ],
+ "app": [
+  [
+   ".ELEMENTS[i],EL_ZH=RL.EL_ZH,",
+   ".ELEMENTS[i],ELT=i=>RL.EL_ZH[i],RZ={supportive:\"顺\",mixed:\"平\",challenging:\"逆\"},EL_ZH=RL.EL_ZH,"
+  ],
+  [
+   "?'You <span class=\"zh\">日主</span>':`${E.TEN_GODS[k].name} <span class=\"zh\">${GOD_ZH[k]}</span>",
+   "?\"你\":`${GOD_ZH[k]}"
+  ],
+  [
+   "p.branch].zh}</span> ${E.STEMS[p.stem].py} ${E.BRANCHES[p.branch].py}`;let db",
+   "p.branch].zh}</span> `;let db"
+  ],
+  [
+   ".yang)} ${EL(dm.el)}",
+   ".yang)} ${ELT(dm.el)}"
+  ],
+  [
+   "esc(now.toLocaleDateString([],{weekday:\"long\",",
+   "esc(now.toLocaleDateString(\"zh-CN\",{weekday:\"long\","
+  ],
+  [
+   ".checked)return showEditErr(`Enter a birth time, or tick \"I don't know the birth time\".`);try{E.",
+   ".checked)return showEditErr(\"请输入出生时间，或勾选“我不知道出生时间”。\");try{E."
+  ],
+  [
+   "?`<b>Your feedback:</b> ${t.y} of ${t.n} marked points fit (${Math.round",
+   "?`<b>你的反馈：</b>已标记${t.n}条，其中${t.y}条相符（${Math.round"
+  ],
+  [
+   "z}</span></b>: ${x.y} of ${x.n} fit (${Math.round",
+   "z}</span></b>：${x.n}条中${x.y}条相符（${Math.round"
+  ],
+  [
+   ".yang)} ${EL(dm.el)}",
+   ".yang)} ${ELT(dm.el)}"
+  ],
+  [
+   ".nick)}</h2><p>${dm.py} · ${yy(dm.yang)} ${EL(dm.el)}",
+   ".nick)}</h2><p> · ${yy(dm.yang)} ${ELT(dm.el)}"
+  ],
+  [
+   "</span> · ${r.strength.verdict} <span class=\"zh\">${r.strength.zh}</span></p>\n      <p class=\"muted small\">${E.BRANCHES[yb].animal} year (${ANIMAL_ZH[yb",
+   "</span> · ${r.strength.zh}</span></p>\n      <p class=\"muted small\">${ANIMAL_ZH[yb"
+  ],
+  [
+   ".BRANCHES[mb].animal} month (${E.BRANCHES[mb].zh}月) · born ${p.date",
+   ".BRANCHES[mb].zh}月（${E.BRANCHES[mb].animal}月）· 生于${p.date"
+  ],
+  [
+   "cf.level}\">Reading confidence: ${cf.level} <span class=\"zh\">可靠性${CF_ZH[cf.level]",
+   "cf.level}\">可靠性：${CF_ZH[cf.level]"
+  ],
+  [
+   "=`<b>Chart pattern<span class=\"zh\"> 格局</span>: ${pt.name} <span class=\"zh\">${pt.zh}</span></b> <span class=\"rate r-${pt.",
+   "=`<b>格局：${pt.zh}</b> <span class=\"rate r-${pt."
+  ],
+  [
+   "===\"broken\"?\"challenging\":\"mixed\"}\">${{formed:\"well formed\",broken:\"broken\",plain:\"plain\"}[pt.fit]} <span class=\"zh\">${{formed:",
+   "===\"broken\"?\"challenging\":\"mixed\"}\">${{formed:"
+  ],
+  [
+   "${PALACE[pal][2]}</span>${PALACE[pal][0]}<span>${PALACE",
+   "${PALACE[pal][0]}<span>${PALACE"
+  ],
+  [
+   "-stem\" data-cell=\"${pal}-stem\" role=\"button\" tabindex=\"0\" aria-label=\"${st.py}, ${PALACE[pal][0",
+   "-stem\" data-cell=\"${pal}-stem\" role=\"button\" tabindex=\"0\" aria-label=\", ${PALACE[pal][0"
+  ],
+  [
+   "}</small><span class=\"han\">${st.zh}</span><span class=\"py\">${st.py}</span><small>${icon(EL_ICON",
+   "}</small><span class=\"han\">${st.zh}</span><span class=\"py\"></span><small>${icon(EL_ICON"
+  ],
+  [
+   ".yang)} ${EL(st.el)}",
+   ".yang)} ${ELT(st.el)}"
+  ],
+  [
+   "pal}-branch\" role=\"button\" tabindex=\"0\" aria-label=\"${br.py} ${br.animal}, ${PALACE[",
+   "pal}-branch\" role=\"button\" tabindex=\"0\" aria-label=\" ${br.animal}, ${PALACE["
+  ],
+  [
+   "zh}</span><span class=\"py\">${br.py} · ${br.animal}</span><small>${icon(",
+   "zh}</span><span class=\"py\"> · ${br.animal}</span><small>${icon("
+  ],
+  [
+   "el])} ${EL(br.el)}",
+   "el])} ${ELT(br.el)}"
+  ],
+  [
+   "STEMS[st].zh}</span> ${E.STEMS[st].py}`,rel=",
+   "STEMS[st].zh}</span>`,rel="
+  ],
+  [
+   "kua} · ${k.group} group <span class=\"zh\">${k.groupZh}</span>`)+",
+   "kua} · ${k.groupZh}`)+"
+  ],
+  [
+   "[0]} <span class=\"zh\">${PALACE[pal][2]}</span></b>${x?`<span class=\"zh dz\">${x",
+   "[0]}</b>${x?`<span class=\"zh dz\">${x"
+  ],
+  [
+   "(\"Branch to you\",`${rl.role} <span class=\"zh\">${ROLE_ZH[rl.role]",
+   "(\"对你的作用\",`${ROLE_ZH[rl.role]"
+  ],
+  [
+   "\"you control it\",Officer:\"controls you\"};$(\"sHead\").",
+   "\"你克它\",Officer:\"克你\"},RWZ={Peer:\"比劫（同类）\",Resource:\"印星（生你）\",Output:\"食伤（你生）\",Wealth:\"财星（你克）\",Officer:\"官杀（克你）\"};$(\"sHead\")."
+  ],
+  [
+   "zh}</span></div></div>\n      <div style=\"min-width:0\"><div class=\"vd\">${S.verdict} <span class=\"zh\">${S.zh}</span></div>\n      <p class=\"pic\">${yy(dm.yang)} ${EL(dm.el)} born in a ${mbr.animal} month (${mbr.zh}, ${EL(mbr.el)} season) is like <b>${esc(S",
+   "zh}</span></div></div>\n      <div style=\"min-width:0\"><div class=\"vd\">${S.zh}</div>\n      <p class=\"pic\">${yyz(dm.yang)}${EL_ZH[dm.el]}日主生于${mbr.zh}月（${EL_ZH[mbr.el]}旺之季），如同<b>${esc(S"
+  ],
+  [
+   "tot*100}%\" title=\"${rl}: ${EL(roleEl(rl))}\"></i>`:\"\",",
+   "tot*100}%\" title=\"${RWZ[rl]}\"></i>`:\"\","
+  ],
+  [
+   "(rl)}\" aria-hidden=\"true\"></i>${EL(roleEl(rl))} ${EL_ZH[roleEl(rl)]}: ${roleWord[rl]}</span>`",
+   "(rl)}\" aria-hidden=\"true\"></i>${EL_ZH[roleEl(rl)]} · ${RWZ[rl]}</span>`"
+  ],
+  [
+   "[\"Peers\",\"比劫\",\"Friends, siblings and partners who stand with you\",\"Rivals for the same money, credit and attention\"],Resource:[\"Resource\",\"印\",\"Backing: mentors, study and a safe base\",\"Too much comfort: waiting to be looked after, slow to move\"]",
+   "[\"比劫\",\"与你并肩的朋友、手足和伙伴\",\"抢同一份钱、功劳和关注的对手\"],Resource:[\"印\",\"你的靠山：贵人、学习和安稳的后方\",\"太过安逸：等人照顾，行动慢\"]"
+  ],
+  [
+   "[\"Output\",\"食伤\",\"An outlet: your skills, ideas and voice pay off\",\"A drain: effort and talk that tire you more than they return\"],Wealth:[\"Wealth\",\"财\",\"The more you take on, the more you keep\",\"Money and chances pass through your hands faster than you can hold them (财多身弱)\"],Officer:[\"Officer\",\"官杀\",\"Pressure you can master, turning into rank and respect\",\"Pressure that weighs on you: demanding bosses, rules and stress\"]",
+   "[\"食伤\",\"出口：你的本事、想法和表达能换来回报\",\"消耗：付出和话说得多，回报却少\"],Wealth:[\"财\",\"越能担当，留下的越多\",\"钱和机会来得快、留不住（财多身弱）\"],Officer:[\"官杀\",\"你能驾驭的压力，转成地位与尊重\",\"压在身上的压力：严格的上司、规矩和紧张\"]"
+  ],
+  [
+   "[0]} <span class=\"zh\">${f[1]}</span> · ${EL(el)} <span class=\"zh\">${EL_ZH[el]}</span></b><span class=\"fk\">",
+   "[0]} · ${EL_ZH[el]}</b><span class=\"fk\">"
+  ],
+  [
+   "</span><span class=\"ft\">${f[g?2:3]}</span></li>`})",
+   "</span><span class=\"ft\">${f[g?1:2]}</span></li>`})"
+  ],
+  [
+   "+4)%5,rootTxt=S.roots.length?`${EL(dmEl)} is hidden in your ${S.roots",
+   "+4)%5,PZ={year:\"年\",month:\"月\",day:\"日\",hour:\"时\"},SEASON_Z={旺:\"与月令同气，力量最旺\",相:\"得月令相生，力量充足\",休:\"要去生月令，力量外泄\",囚:\"要去克月令，费力而耗\",死:\"被月令所克，力量最弱\"},rootTxt=S.roots.length?`${EL_ZH[dmEl]}藏于${S.roots"
+  ],
+  [
+   "(x=>`${x.p} branch (${x.level} root)`).join",
+   "(x=>`${PZ[x.p]}支（${x.level===\"main\"?\"本气根\":\"余气根\"}）`).join"
+  ],
+  [
+   "`:`None of your branches holds ${EL(dmEl)}, so your Day Master has nothing to stand on.`,helpTxt=",
+   "`:`四个地支都没有藏${EL_ZH[dmEl]}，日主无根，难以立足。`,helpTxt="
+  ],
+  [
+   "Your ${S.helperStems.join(\" and \")} stem${S.helperStems.length>1?\"s are\":\" is\"} ${EL(dmEl)} or ${EL(resEl)} (which feeds ${EL(dmEl)}): ${S.helperStems.length} of ${S.otherStems}.`:`None of your other ",
+   "${S.helperStems.map(p2=>PZ[p2]+\"干\").join(\"、\")}是${EL_ZH[dmEl]}（比劫）或${EL_ZH[resEl]}（印），其余${S.otherStems}个天干中有${S.helperStems.length}个帮扶日主。`:`其余"
+  ],
+  [
+   "S.otherStems} stems is ${EL(dmEl)} or ${EL(resEl)}, so no visible stem stands with you.`;$(",
+   "S.otherStems}个天干都不是${EL_ZH[dmEl]}或${EL_ZH[resEl]}，天干上没有帮手。`;$("
+  ],
+  [
+   "`,`You were born in a ${EL(mbr.el)} month. For ${EL(dmEl)} that is <b>${S.season.name} ${S.season.zh}</b>. The month counts most, so this check matters most.`,S.",
+   "`,`月令为${E.BRANCHES[S.season.branch].zh}（${EL_ZH[mbr.el]}），${EL_ZH[dmEl]}在此月处于<b>「${S.season.zh}」</b>：${SEASON_Z[S.season.zh]||\"\"}。月令对日主影响最大，所以这一项最关键。`,S."
+  ],
+  [
+   "`Roots 得地: ${S.deDi?\"rooted\":\"not rooted enough\"}",
+   "`得地：${S.deDi?\"有根\":S.roots.length?\"根浅\":\"无根\"}"
+  ],
+  [
+   ")}`;const useCard=(el,why)",
+   ")}`;const RWZ2={Peer:\"比劫 · 同类帮身\",Resource:\"印 · 生扶日主\",Output:\"食伤 · 泄秀\",Wealth:\"财 · 日主所克\",Officer:\"官杀 · 克制日主\"},useCard=(el,why)"
+  ],
+  [
+   "icon(EL_ICON[el])} ${EL(el)} ${EL_ZH[",
+   "icon(EL_ICON[el])} ${EL_ZH["
+  ],
+  [
+   "===el?`cure for too much ${EL(S.medicine.ill)} 药`:S.",
+   "===el?`药：克制过多的${EL_ZH[S.medicine.ill]}`:S."
+  ],
+  [
+   "4?\"cools a hot chart\":\"warms a cold chart\":roleWord[roleOf(el)]",
+   "4?\"调候 · 为燥热的命局降温\":\"调候 · 为寒冷的命局暖局\":RWZ2[roleOf(el)]"
+  ],
+  [
+   "icon(EL_ICON[el])} ${EL(el)} ${EL_ZH[",
+   "icon(EL_ICON[el])} ${EL_ZH["
+  ],
+  [
+   "el])}</span>\n            <span class=\"bt\"><b>${EL(x.el)} ${EL_ZH[x.el]} · ${Math.round",
+   "el])}</span>\n            <span class=\"bt\"><b>${ELT(x.el)} · ${Math.round"
+  ],
+  [
+   ".el]}</span>\n            <span class=\"btrack\" role=\"img\" aria-label=\"${EL(x.el)}",
+   ".el]}</span>\n            <span class=\"btrack\" role=\"img\" aria-label=\"${ELT(x.el)}"
+  ],
+  [
+   "cl.luckRating}\">10-year luck: ${cl.luckRating}</span>`:\"\"}",
+   "cl.luckRating}\">大运：${RZ[cl.luckRating]}</span>`:\"\"}"
+  ],
+  [
+   "getFullYear()}: ${cl.annualRating}</span></div>`}const ci",
+   "getFullYear()}: ${RZ[cl.annualRating]}</span></div>`}const ci"
+  ],
+  [
+   "i])} ${n} <span class=\"zh\">${EL_ZH[i]}</span> <small class=\"muted\">${ROLE_TXT[role][1].toLowerCase()}</small> ${tag}</span><div class=\"track\"><div class=\"fill f-",
+   "i])} ${EL_ZH[i]} <small class=\"muted\">${ROLE_TXT[role][0]}</small> ${tag}</span><div class=\"track\"><div class=\"fill f-"
+  ],
+  [
+   "\"\")+`<p class=\"muted small\">% = share of the whole chart, counting the hidden stems inside each branch. This is the figure the readings use. Visible characters: ${E.ELEMENTS.map((n,",
+   "\"\")+`<p class=\"muted small\">% = 在整个命局中所占的比例，包括地支里的藏干。解读用的就是这个数字。可见的字：${EL_ZH.map((n,"
+  ],
+  [
+   "0)?` ${E.ELEMENTS.filter((n,",
+   "0)?` ${EL_ZH.filter((n,"
+  ],
+  [
+   ").join(\" and \")} ${cnt.filter(x=>!x).length>1?\"do\":\"does\"} not show on the surface${E.ELEMENTS",
+   ").join(\"、\")}没有出现在表面${E.ELEMENTS"
+  ],
+  [
+   "el])} ${EL(el)} ${EL_ZH[el]} <small>· ${ROLE_TXT[E",
+   "el])} ${ELT(el)} <small>· ${ROLE_TXT[E"
+  ],
+  [
+   "dmEl,el)][1].toLowerCase()}</small></span>`,dos=",
+   "dmEl,el)][0]}</small></span>`,dos="
+  ],
+  [
+   "length?[`Don't start big risks in years heavy in ${EL(avoid[0])",
+   "length?[`${ELT(avoid[0])"
+  ],
+  [
+   "+\"T00:00:00\").toLocaleDateString([],{day:\"numeric\",",
+   "+\"T00:00:00\").toLocaleDateString(\"zh-CN\",{day:\"numeric\","
+  ],
+  [
+   "(el=>`${EL(el)} ${EL_ZH[el]}`).join",
+   "(el=>`${ELT(el)}`).join"
+  ],
+  [
+   ")||\"<li>Nothing stands out.</li>\"}</ul></div></div>\n      <p class=\"small\" style=\"margin:10px 0 0\"><b>When to act.</b> This year is <b>${thisY}</b> for you. ${goodM?`",
+   ")||\"<li>没有特别需要避免的。</li>\"}</ul></div></div>\n      <p class=\"small\" style=\"margin:10px 0 0\"><b>什么时候行动。</b>今年对你来说是<b>${RZ[thisY]}</b>。${goodM?`"
+  ],
+  [
+   "st.zh}</span>${st.py} · ${yy(st.yang)} ${EL(st.el)} ${yyz(st.yang)",
+   "st.zh}</span>${yyz(st.yang)"
+  ],
+  [
+   "===\"DM\"?\"<b>This is you, the Day Master 日主.</b> Everything else in the chart is read against this character.\":`To you it is <b>${E.TEN_GODS[g].name} ${GOD_ZH[g]",
+   "===\"DM\"?\"<b>这就是你，日主。</b>命局中的其他一切都是相对这个字来看的。\":`对你来说它是<b>${GOD_ZH[g]"
+  ],
+  [
+   "zh}</span>${br.py} · ${br.animal} ${ANIMAL_ZH[x.branch]} · ${EL(br.el)} ${EL_ZH[br",
+   "zh}</span>${br.animal} · ${EL_ZH[br"
+  ],
+  [
+   "].zh}</b> ${E.STEMS[h.stem].py} (${h.role}) · ${E.TEN_GODS[h.god].name} ${GOD_ZH[h",
+   "].zh}</b> （${{main:\"本气\",middle:\"中气\",residual:\"余气\"}[h.role]}） · ${GOD_ZH[h"
+  ],
+  [
+   "`<li class=\"${i.tone,\"\"}\">${esc",
+   "`<li class=\"${i.tone===\"good\",\"\"}\">${esc"
+  ],
+  [
+   "let out=`<svg viewBox=\"0 0 320 290\" role=\"img\" aria-label=\"Five element cycle with ${EL(dmEl)} as your element\">\n      <defs><marker id=\"arr\" class=\"mk\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\"/></marker>\n      <marker id=\"arrL\" class=\"mkl\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\"/></marker></defs>`",
+   "let out=`<svg viewBox=\"0 0 320 290\" role=\"img\" aria-label=\"Five element cycle with ${ELT(dmEl)} as your element\">\n      <defs><marker id=\"arr\" class=\"mk\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\"/></marker>\n      <marker id=\"arrL\" class=\"mkl\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\"/></marker></defs>`"
+  ],
+  [
+   "NR+15}\">${n}${help?\" ✓\":avoid?",
+   "NR+15}\">${help?\" ✓\":avoid?"
+  ],
+  [
+   "(i),n=EL(i),how=",
+   "(i),n=ELT(i),how="
+  ],
+  [
+   "{Output:`Your ${EL(dmEl)} feeds ${",
+   "{Output:`你的${ELT(dmEl)}生${"
+  ],
+  [
+   "${n} feeds your ${EL(dmEl)}, so ${",
+   "${n}生你的${ELT(dmEl)}，所以${"
+  ],
+  [
+   ",Wealth:`Your ${EL(dmEl)} controls ${",
+   ",Wealth:`你的${ELT(dmEl)}克${"
+  ],
+  [
+   "${n} controls your ${EL(dmEl)}, so ${",
+   "${n}克你的${ELT(dmEl)}，所以${"
+  ],
+  [
+   ".usefulEls].map(EL).join(\" and \")",
+   ".usefulEls].map(ELT).join(\"、\")"
+  ],
+  [
+   "\"\"))}</p>\n      <p><b>How much you have.</b> ${cnt[i]} of your ${seen} visible characters, and about ${pct}% of the chart once hidden stems are counted: ",
+   "\"\"))}</p>\n      <p><b>你有多少。</b>在你${seen}个可见的字中占${cnt[i]}个；算上藏干约占命局的${pct}%："
+  ],
+  [
+   "p.zh}</span>${p.label} · age ${L.a0}–${",
+   "p.zh}</span>大运 · ${L.a0}–${"
+  ],
+  [
+   ".y0}–${end})</h3>\n      <p><span class=\"rate r-${rt}\">${rt} ",
+   ".y0}–${end}）</h3>\n      <p><span class=\"rate r-${rt}\">"
+  ],
+  [
+   "next.zh}, which looks ${L.next.rating}.</p>`:\"\"}",
+   "next.zh}，看起来${RATE_ZH[L.next.rating]}。</p>`:\"\"}"
+  ],
+  [
+   "===\"likely\"?\"mixed\":\"neutral\"}\">${LV2[x.level][0]} <span class=\"zh\">${LV2[x",
+   "===\"likely\"?\"mixed\":\"neutral\"}\">${LV2[x"
+  ],
+  [
+   "\"><span class=\"aci\">${icon(ic)}</span><b>${l}</b><span class=\"zh\">${z}</span></button>",
+   "\"><span class=\"aci\">${icon(ic)}</span><b>${z}</b></button>"
+  ],
+  [
+   "(e=>`${EL(e)} ${EL_ZH[e]}",
+   "(e=>`${EL_ZH[e]}"
+  ],
+  [
+   ",godName=k=>`${E.TEN_GODS[k].name} ${RL.GOD_ZH[",
+   ",godName=k=>`${RL.GOD_ZH["
+  ],
+  [
+   ".nick)}</b>: ${y.a} ${RATE_ZH[y.a]",
+   ".nick)}</b>：${RATE_ZH[y.a]"
+  ],
+  [
+   "esc(o.nick)}</b>: ${y.b} ${RATE_ZH[y",
+   "esc(o.nick)}</b>：${RATE_ZH[y"
+  ],
+  [
+   "res.love.label[0]} ${res.love.label[1]} (${res.love.score}/100). Work: ${res.work.label[0]} ${res.work",
+   "res.love.label[1]}（${res.love.score}/100）。工作：${res.work"
+  ],
+  [
+   "a.name}</b> (${a.level}): ${",
+   "a.name}</b>（${{likely:\"较可能\",possible:\"可能\"}[a.level]||a.level}）：${"
+  ],
+  [
+   "${v.pillar.zh}) is a ${v.rating} ${RATE_ZH[v",
+   "${v.pillar.zh}）对你来说是${RATE_ZH[v"
+  ],
+  [
+   "fmtD(m.end)}) is ${m.rating} ${RATE_ZH[m",
+   "fmtD(m.end)}）对你来说是${RATE_ZH[m"
+  ],
+  [
+   ":`${pt.name} ${pt.zh}: ${pt.",
+   ":`${pt.zh}：${pt."
+  ],
+  [
+   "(e=>`<b>${EL(e)} ${EL_ZH[e]}</b>: ${capF(RL",
+   "(e=>`<b>${ELT(e)}</b>：${capF(RL"
+  ],
+  [
+   ":`Your ${pt.name} ${pt.zh} suits ${pt.",
+   ":`你的${pt.zh}适合${pt."
+  ],
+  [
+   "(e=>`<b>${EL(e)} ${EL_ZH[e]}</b>: ${capF(RL",
+   "(e=>`<b>${ELT(e)}</b>：${capF(RL"
+  ],
+  [
+   ",`Your ${pt.name} ${pt.zh} leans ${OWN.",
+   ",`你的${pt.zh}${OWN."
+  ],
+  [
+   "pillar.zh} (${v.rating})`)}if",
+   "pillar.zh}（${RATE_ZH[v.rating]}）`)}if"
+  ],
+  [
+   "${B[b].animal} ${B[b].zh}`),",
+   "${B[b].zh}`),"
+  ],
+  [
+   ".map(b=>`${B[b].animal} ${B[b]",
+   ".map(b=>`${B[b]"
+  ],
+  [
+   ".map(e=>`${EL(e)} ${EL_ZH[e]",
+   ".map(e=>`${EL_ZH[e]"
+  ],
+  [
+   "y0+10}) is ${st.rating} ${RATE_ZH[st.rating]",
+   "y0+10}）对你来说是${RATE_ZH[st.rating]"
+  ],
+  [
+   "next.from} the next decade looks ${st.next.rating}.`:\"\",",
+   "next.from}年起，下一步大运看起来${RATE_ZH[st.next.rating]}。`:\"\","
+  ],
+  [
+   "(e=>`Too much ${EL(e)} ${EL_ZH[e]}: ${tend(ROLE_DONT",
+   "(e=>`${ELT(e)}太多：${tend(ROLE_DONT"
+  ],
+  [
+   "?`Your ${pt.name} is broken: ${pt.note",
+   "?`你的${pt.zh}被破：${pt.note"
+  ],
+  [
+   "pillar.label}, ${v.rating}${notes[Y",
+   "pillar.label}, ${RZ[v.rating]}${notes[Y"
+  ],
+  [
+   ".yang)} ${EL(st.el)}",
+   ".yang)}${ELT(st.el)}"
+  ],
+  [
+   "v.rating}\">${v.rating} ${RATE_ZH[v.rating]",
+   "v.rating}\">${RATE_ZH[v.rating]"
+  ],
+  [
+   "luck.zh} (${v.luckRating})</span>`:' <span class=\"muted small\">before your first 10-year luck pillar</span>'}",
+   "luck.zh}（${RZ[v.luckRating]}）中</span>`:' <span class=\"muted small\">在第一步大运之前</span>'}"
+  ],
+  [
+   "rk({text:`On top: ${E.TEN_GODS[v.sg].name} ${GOD_ZH[v.",
+   "rk({text:`天干：${GOD_ZH[v."
+  ],
+  [
+   "{text:`Below: ${E.TEN_GODS[v.bg].name} ${GOD_ZH[v.bg]",
+   "{text:`地支：${GOD_ZH[v.bg]"
+  ],
+  [
+   "{text:`Its elements, ${EL(st.el)} over ${EL(br.el)}, make it ${v.rating} for you, judged against your helpful elements.`,why:",
+   "{text:`它的五行（${ELT(st.el)}在上、${ELT(br.el)}在下）按你的喜用五行来判断，对你来说是${RZ[v.rating]}。`,why:"
+  ],
+  [
+   "+\"T00:00:00\").toLocaleDateString([],{day:\"numeric\",",
+   "+\"T00:00:00\").toLocaleDateString(\"zh-CN\",{day:\"numeric\","
+  ],
+  [
+   "+\"T00:00:00\").toLocaleDateString([],{day:\"numeric\",",
+   "+\"T00:00:00\").toLocaleDateString(\"zh-CN\",{day:\"numeric\","
+  ],
+  [
+   "+\"T00:00:00\").toLocaleDateString([],{month:\"short\"}",
+   "+\"T00:00:00\").toLocaleDateString(\"zh-CN\",{month:\"short\"}"
+  ],
+  [
+   ".start)}: ${m.energy} energy${m.isKey",
+   ".start)}: ${{high:\"高\",steady:\"平稳\",low:\"低\"}[m.energy]} energy${m.isKey"
+  ],
+  [
+   "\"\")+`<span class=\"mtag\">Energy ${m.energy}</span>`+[...",
+   "\"\")+`<span class=\"mtag\">能量${{high:\"高\",steady:\"平稳\",low:\"低\"}[m.energy]}</span>`+[..."
+  ],
+  [
+   "name} ${k.zh}</b> (${k.level})`).",
+   "name}</b> (${k.level})`)."
+  ],
+  [
+   ".story)}</p>\n          <p class=\"small\">Energy is <b>${m.energy}</b>: the month brings ${EL(E.STEMS[m",
+   ".story)}</p>\n          <p class=\"small\">能量<b>${{high:\"高\",steady:\"平稳\",low:\"低\"}[m.energy]}</b>：这个月${ELT(E.STEMS[m"
+  ],
+  [
+   ".el)} over ${EL(E.BRANCHES[m",
+   ".el)}在上、${ELT(E.BRANCHES[m"
+  ],
+  [
+   ".el)}, which is ${m.rating} for you.</p>\n          <div class=\"mlists\"><div class=\"g\"><b>✓ Do</b><ul>${m.dos",
+   ".el)}在下，对你来说是${RZ[m.rating]}。</p>\n          <div class=\"mlists\"><div class=\"g\"><b>✓ 宜</b><ul>${m.dos"
+  ],
+  [
+   ".links.length} link${x.links.length>1?\"s\":\"\"} to your chart`:\"\",x.",
+   ".links.length}处联系`:\"\",x."
+  ],
+  [
+   "${x.pillar.zh}</span>\n        <span class=\"small\" style=\"min-width:0\"><b>${E.TEN_GODS[x.god].name} <span class=\"zh\">${GOD_ZH[x",
+   "${x.pillar.zh}</span>\n        <span class=\"small\" style=\"min-width:0\"><b>${GOD_ZH[x"
+  ],
+  [
+   "x.animal} hour</h3>\n          <p><b>If born in this hour</b><br>The hour stem is ${E.TEN_GODS[x.god].name} <span class=\"zh\">${GOD_ZH[x.god]",
+   "x.animal}时</h3>\n          <p><b>如果生于这个时辰</b><br>时干是${GOD_ZH[x.god]"
+  ],
+  [
+   "</p>\n          <p><b>Your Day Master in this hour</b><br>${x.stage.name} <span class=\"zh\">${x.stage.zh}</span>: ${esc(",
+   "</p>\n          <p><b>日主在此时辰的状态</b><br>${x.stage.zh}：${esc("
+  ],
+  [
+   ")}.</p>`:\"\"}\n          <p><b>What changes in the chart</b><br>Strength would read ${esc(x.strength.toLowerCase())} <span class=\"zh\">${x.strengthZh",
+   ")}.</p>`:\"\"}\n          <p><b>命局会有什么变化</b><br>旺衰会是${x.strengthZh"
+  ],
+  [
+   "x.tier}\">${x.tier}</span>`).join",
+   "x.tier}\">${{strong:\"强\",medium:\"中\",weak:\"弱\"}[x.tier]}</span>`).join"
+  ],
+  [
+   "${a.name} ${a.zh}`).join(\", \"",
+   "${a.name}`).join(\"、\""
+  ],
+  [
+   "<p class=\"muted small\"><b>Tuned to your results:</b> ${calibrate.info.n} signals reweighted from ${calibrate.info.years} years you reviewed.</p>`:'<p class=\"muted small\">Tick what happened in past years (8 or more across all people) and the planner tunes its signals to your real results.</p>'}",
+   "<p class=\"muted small\"><b>已按你的复盘调整：</b>根据你复盘的${calibrate.info.years}个年份，调整了${calibrate.info.n}个信号的权重。</p>`:'<p class=\"muted small\">在过去的年份勾选实际发生的事（所有人合计8年以上），流年规划会按你的真实结果自动调整信号。</p>'}"
+  ],
+  [
+   ">=5?`${k} of ${n} <span class=\"muted\">(${range(k",
+   ">=5?`${n}次中${k}次<span class=\"muted\">(${range(k"
+  ],
+  [
+   ")</span>`:`${k} of ${n} <span class=\"muted\">· need 5+</span>`:\"–\",",
+   ")</span>`:`${n}次中${k}次<span class=\"muted\">· 需要5次以上</span>`:\"–\","
+  ],
+  [
+   ",1).toLocaleDateString([],{month:\"long\",",
+   ",1).toLocaleDateString(\"zh-CN\",{month:\"long\","
+  ],
+  [
+   "+\"T00:00:00\").toLocaleDateString([],{weekday:\"long\",",
+   "+\"T00:00:00\").toLocaleDateString(\"zh-CN\",{weekday:\"long\","
+  ],
+  [
+   "pillar.label} day brings ${E.TEN_GODS[d.god].name} ${GOD_ZH[d.god]} and is ${d.rating} for this person's elements.</p>\n      ${d.flags",
+   "pillar.label}日带来${GOD_ZH[d.god]}，对这个人的五行来说是${RZ[d.rating]}。</p>\n      ${d.flags"
+  ],
+  [
+   "kua}</b> · ${k.group} group <span class=\"zh\">${k.groupZh}</span> <span class=\"muted small\">(birth year ${k.",
+   "kua}</b> · ${k.groupZh} <span class=\"muted small\">（出生年${k."
+  ],
+  [
+   "\"b\"}\">${d.dir}</span><span><b>${d.name}</b> <span class=\"zh\">${d.zh}</span> · ${d.dirName}: ${d.use",
+   "\"b\"}\">${d.dirName}</span><span><b>${d.name}</b>：${d.use"
+  ],
+  [
+   "esc(now.toLocaleDateString([],{weekday:\"long\",",
+   "esc(now.toLocaleDateString(\"zh-CN\",{weekday:\"long\","
+  ],
+  [
+   "}</small><span class=\"zh\">${p.zh}</span><small>${p.label} · ${E.BRANCHES",
+   "}</small><span class=\"zh\">${p.zh}</span><small>${E.BRANCHES"
+  ],
+  [
+   "\"bad\":\"\"}\">Month: ${x.month.rating}</span>`:\"\",",
+   "\"bad\":\"\"}\">月：${RZ[x.month.rating]}</span>`:\"\","
+  ],
+  [
+   "\"bad\":\"\"}\">Year: ${x.year.rating}</span>`].concat",
+   "\"bad\":\"\"}\">年：${RZ[x.year.rating]}</span>`].concat"
+  ],
+  [
+   ".innerHTML=`<thead><tr><th>Birth</th><th>Your pillars</th><th>${okN} of ${n}</th></tr></thead><tbody>${rows.join",
+   ".innerHTML=`<thead><tr><th>出生</th><th>你的四柱</th><th>${n}次中${okN}次</th></tr></thead><tbody>${rows.join"
+  ],
+  [
+   "+\"T00:00:00\").toLocaleDateString([],{month:\"short\",",
+   "+\"T00:00:00\").toLocaleDateString(\"zh-CN\",{month:\"short\","
+  ],
+  [
+   "(m=>`<li class=\"${m.rating}\"><div class=\"yah\"><b>${mon(m",
+   "(m=>`<li class=\"${RZ[m.rating]}\"><div class=\"yah\"><b>${mon(m"
+  ],
+  [
+   "Date().toLocaleDateString()}</p></div></header>\n      <div class=\"rp\">${pill}",
+   "Date().toLocaleDateString(\"zh-CN\")}</p></div></header>\n      <div class=\"rp\">${pill}"
+  ],
+  [
+   "dm.zh} ${dm.py}, ${yy(dm.yang)} ${EL(dm.el)} · <b>${r.strength.verdict} ${r.strength",
+   "dm.zh}（${yyz(dm.yang)}${EL_ZH[dm.el]}）· <b>${r.strength"
+  ],
+  [
+   ".map(e=>`${EL(e)} ${EL_ZH[e]",
+   ".map(e=>`${EL_ZH[e]"
+  ],
+  [
+   ".map(e=>`${EL(e)} ${EL_ZH[e]",
+   ".map(e=>`${EL_ZH[e]"
+  ],
+  [
+   "pillar.zh}</b>: ${v.rating}${ex.length",
+   "pillar.zh}</b>：${RZ[v.rating]}${ex.length"
+  ],
+  [
+   "name} ${s.zh} (${s.where.join(\", \")}",
+   "name} （${s.where.map(w=>PALACE[w][0]).join(\"、\")}"
+  ],
+  [
+   "</b>: <span class=\"rate r-${rt}\">${rt}</span>${fl.length",
+   "</b>：<span class=\"rate r-${rt}\">${RATE_ZH[rt]}</span>${fl.length"
+  ],
+  [
+   "\"\")}</ul>`:`<p class=\"muted small\">The year does not touch the palaces that carry this bond, so it mainly works through each person's own year below.</p>`}\n      <p><b>Each of you</b></p><ul>${line(\"A\"",
+   "\"\")}</ul>`:'<p class=\"muted small\">流年没有触动这段关系的宫位，主要通过下面各自的流年起作用。</p>'}\n      <p><b>各自的流年</b></p><ul>${line(\"A\""
+  ],
+  [
+   "${PALACE[k][2]}</span>${PALACE[k][0]}</div>`)",
+   "${PALACE[k][0]}</div>`)"
+  ],
+  [
+   ".yang)} ${EL(dm.el)}",
+   ".yang)} ${ELT(dm.el)}"
+  ],
+  [
+   "<small>${part===\"stem\"?EL(x.el):x.animal}</small></div>",
+   "<small>${part===\"stem\"?EL_ZH[x.el]:x.animal}</small></div>"
+  ],
+  [
+   "}\">${v.score}<small> / 100</small></span></div>\n      <span class=\"small\"><b>${v.label[0]}</b> <span class=\"zh\">${v.label",
+   "}\">${v.score}<small> / 100</small></span></div>\n      <span class=\"small\"><b>${v.label"
+  ],
+  [
+   "<small> / 100</small></span></div>\n      <span class=\"small\"><b>${v.label[0]}</b> <span class=\"zh\">${v.label[1]}</span></span>\n      <div class=\"minis\">${st",
+   "<small> / 100</small></span></div>\n      <span class=\"small\"><b>${v.label[1]}</b></span>\n      <div class=\"minis\">${st"
+  ],
+  [
+   "k.name} ${k.zh}</h3>\n      <p>${esc(nickTwo.A)",
+   "k.name}</h3>\n      <p>${esc(nickTwo.A)"
+  ],
+  [
+   "void 0?` Leans towards ${EL(x.el)} ${EL_ZH[x.el]}.`:\"\"}",
+   "void 0?`偏向${ELT(x.el)}。`:\"\"}"
+  ],
+  [
+   ".lastExported).toLocaleString()}.`:\"Not exported from this device yet. Export now and then as a backup.\"",
+   ".lastExported).toLocaleString(\"zh-CN\")}。`:\"这台设备还没有导出过。请不时导出一份作为备份。\""
+  ],
+  [
+   "Date().toLocaleTimeString([],{hour:\"2-digit\",",
+   "Date().toLocaleTimeString(\"zh-CN\",{hour:\"2-digit\","
+  ]
+ ],
+ "markup": [
+  [
+   "<header class=\"topbar\">\n    <div class=\"titlerow\">\n      <h1>BaZi Profiles <span class=\"zh\">八字</span></h1>\n      <button class=\"sync btn small\" id=\"syncBadge\" type=\"button\" title=\"Sync status\"><span class=\"dot\" id=\"syncDot\"></span><svg class=\"ic ic-sync\" aria-hidden=\"true\">",
+   "<header class=\"topbar\">\n    <div class=\"titlerow\">\n      <h1>八字档案</h1>\n      <button class=\"sync btn small\" id=\"syncBadge\" type=\"button\" title=\"同步状态\"><span class=\"dot\" id=\"syncDot\"></span><svg class=\"ic ic-sync\" aria-hidden=\"true\">"
+  ],
+  [
+   "<use href=\"#i-people\"></use></svg><span class=\"tl\">People</span><span class=\"zh tz\">名册</span></button>\n      <button role=\"tab\" id=\"navToday\" aria-selected=\"false\">",
+   "<use href=\"#i-people\"></use></svg><span class=\"tl\">人物</span></button>\n      <button role=\"tab\" id=\"navToday\" aria-selected=\"false\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-today\"></use></svg><span class=\"tl\">本月</span></button>\n      <button role=\"tab\" id=\"navCompare\" aria-selected=\"false\">"
+  ],
+  [
+   "<use href=\"#i-today\"></use></svg><span class=\"tl\">This month</span><span class=\"zh tz\">本月</span></button>\n      <button role=\"tab\" id=\"navCompare\" aria-selected=\"false\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-venn\"></use></svg><span class=\"tl\">Compare</span><span class=\"zh tz\">合盘</span></button>\n      <button role=\"tab\" id=\"navAsk\" aria-selected=\"false\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sparkle\"></use></svg><span class=\"tl\">Ask</span><span class=\"zh tz\">问一问</span></button>\n      <button role=\"tab\" id=\"navSettings\" aria-selected=\"false\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sliders\"></use></svg><span class=\"tl\">Settings</span><span class=\"zh tz\">设置</span></button>\n    </nav>",
+   "<use href=\"#i-venn\"></use></svg><span class=\"tl\">合盘</span></button>\n      <button role=\"tab\" id=\"navAsk\" aria-selected=\"false\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sparkle\"></use></svg><span class=\"tl\">问一问</span></button>\n      <button role=\"tab\" id=\"navSettings\" aria-selected=\"false\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sliders\"></use></svg><span class=\"tl\">设置</span></button>\n    </nav>"
+  ],
+  [
+   "<h2 id=\"tcH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-today\"></use></svg>Today <span class=\"zh\">今日</span></h2><span class=\"muted small\" id=\"tcDate\"></span></header>\n      <div class=\"tclist\" id=\"tcList\">",
+   "<h2 id=\"tcH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-today\"></use></svg>今日</h2><span class=\"muted small\" id=\"tcDate\"></span></header>\n      <div class=\"tclist\" id=\"tcList\">"
+  ],
+  [
+   "</summary>\n        <dl class=\"gloss\">\n          <dt>Four pillars <span class=\"zh\">四柱 · 八字</span></dt><dd>Your birth year, month, day and hour, each written as a pair of characters. Eight characters in all.</dd>\n          <dt>Stems and branches <span class=\"zh\">天干 · 地支</span></dt><dd>Ten stems (甲 乙 丙 丁 戊 己 庚 辛 壬 癸) sit on top; twelve branches (子 丑 寅 卯 辰 巳 午 未 申 酉 戌 亥), one per animal, sit below.</dd>\n          <dt>Day Master <span class=\"zh\">日主</span></dt><dd>The top character of the day pillar. It stands for you; the rest of the chart is read in relation to it.</dd>\n          <dt>Five elements <span class=\"zh\">五行</span></dt><dd>Wood, Fire, Earth, Metal, Water. Each feeds the next (木生火) and controls another (水克火).</dd>\n          <dt>Ten gods <span class=\"zh\">十神</span></dt><dd>Names for how each character relates to you: Peers 比劫 are your own element, Output 食伤 is what you produce, Wealth 财 is what you control, Officer 官杀 is what controls you, Resource 印 is what feeds you.</dd>\n          <dt>Strength and useful elements <span class=\"zh\">旺衰 · 喜用神</span></dt><dd>A strong Day Master benefits from elements that use its energy; a weak one benefits from elements that add to it.</dd>\n          <dt>Solar terms <span class=\"zh\">节气</span></dt><dd>BaZi months start on solar terms (around the 4th to 8th of each Western month). The year starts at Start of Spring 立春, around 4 February.</dd>\n          <dt>Luck pillars <span class=\"zh\">大运 · 流年</span></dt><dd>Ten-year periods that colour each stage of life. The pillar for the current year is 流年.</dd>\n        </dl>",
+   "</summary>\n        <dl class=\"gloss\">\n          <dt>四柱</dt><dd>你出生的年、月、日、时，每一柱写成两个字，一共八个字。</dd>\n          <dt>天干与地支</dt><dd>十天干（甲 乙 丙 丁 戊 己 庚 辛 壬 癸）在上；十二地支（子 丑 寅 卯 辰 巳 午 未 申 酉 戌 亥），每支对应一个生肖，在下。</dd>\n          <dt>日主</dt><dd>日柱的天干。它代表你自己；命局的其他部分都是根据它来看的。</dd>\n          <dt>五行</dt><dd>木、火、土、金、水。每一行生下一行（木生火），也克另一行（水克火）。</dd>\n          <dt>十神</dt><dd>说明每个字与你的关系：比劫是与你同类的五行，食伤是你生出的，财是你克的，官杀是克你的，印是生你的。</dd>\n          <dt>旺衰与喜用神</dt><dd>日主强，适合用来泄耗它能量的五行；日主弱，适合用来生扶它的五行。</dd>\n          <dt>节气</dt><dd>八字的月份从节气开始（大约在每个公历月的4日到8日）。一年从立春开始，大约在2月4日。</dd>\n          <dt>大运</dt><dd>每十年一个阶段，影响人生的各个时期。当年的那一柱叫流年。</dd>\n        </dl>"
+  ],
+  [
+   "<h2 id=\"tdH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-today\"></use></svg>Today <span class=\"zh\">今日</span></h2><span class=\"muted small\" id=\"tdDate\"></span></header>\n      <div class=\"today-head\" id=\"tdHead\">",
+   "<h2 id=\"tdH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-today\"></use></svg>今日</h2><span class=\"muted small\" id=\"tdDate\"></span></header>\n      <div class=\"today-head\" id=\"tdHead\">"
+  ],
+  [
+   "<h2 id=\"pH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-pillars\"></use></svg>Four pillars <span class=\"zh\">四柱八字</span></h2>\n      <div class=\"pillars\" id=\"pillars\"></div>\n      <p class=\"muted small\">",
+   "<h2 id=\"pH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-pillars\"></use></svg>四柱</h2>\n      <div class=\"pillars\" id=\"pillars\"></div>\n      <p class=\"muted small\">"
+  ],
+  [
+   "<h2 id=\"sH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-scale\"></use></svg>Day Master <span class=\"zh\">日主</span></h2></header>\n      <div id=\"sHead\"></div>\n      ",
+   "<h2 id=\"sH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-scale\"></use></svg>日主</h2></header>\n      <div id=\"sHead\"></div>\n      "
+  ],
+  [
+   "<h2 id=\"iH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-link\"></use></svg>Interactions in the chart <span class=\"zh\">刑冲合害</span></h2></header>\n      <p class=\"muted small\">Solid lines are harmonies, dashed lines are tensions. Each one links two parts of your life: year = family and social life, month = career, day = you and your relationship, hour = children and later life.</p>",
+   "<h2 id=\"iH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-link\"></use></svg>命局中的刑冲合害</h2></header>\n      <p class=\"muted small\">实线是合，虚线是冲刑害。每一条都连接你生活的两个方面：年柱 = 家庭与社交，月柱 = 事业，日柱 = 你和你的感情，时柱 = 子女与晚年。</p>"
+  ],
+  [
+   "<h2 id=\"eH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-cycle\"></use></svg>Five elements <span class=\"zh\">五行生克</span></h2>\n      <p class=\"muted small\">Your own element is marked YOU. Every other element plays one role for you: it feeds you, you feed it, you control it, or it controls you. Solid arrows feed (生), dashed arrows control (克). Tap an element to see what it means for you, how much of it you have, and whether it helps.</p>\n      ",
+   "<h2 id=\"eH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-cycle\"></use></svg>五行</h2>\n      <p class=\"muted small\">标着“你”的是你自己的五行。其他每个五行对你都扮演一个角色：生你、你生它、你克它，或克你。实线箭头表示生，虚线箭头表示克。点一个五行，看看它对你意味着什么、你有多少，以及它是否对你有帮助。</p>\n      "
+  ],
+  [
+   "<h2 id=\"planH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-target\"></use></svg>Your action plan <span class=\"zh\">行动指南</span></h2>\n      <div id=\"plan\"></div>\n    </section>",
+   "<h2 id=\"planH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-target\"></use></svg>行动指南</h2>\n      <div id=\"plan\"></div>\n    </section>"
+  ],
+  [
+   "<h2 id=\"tlH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-calendar\"></use></svg>Ten-year luck <span class=\"zh\">大运</span></h2>\n      <p class=\"muted small\" id=\"tlHint\">Each tile is a 10-year period. The filled dots show how well it suits you (three supportive, two mixed, one challenging). Tap one for details.</p>\n      ",
+   "<h2 id=\"tlH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-calendar\"></use></svg>大运</h2>\n      <p class=\"muted small\" id=\"tlHint\">每一格是十年。实心点表示它适不适合你（三点为顺，两点为平，一点为逆）。点一格看详情。</p>\n      "
+  ],
+  [
+   "<h2 id=\"yH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sun\"></use></svg>Year planner <span class=\"zh\">流年</span></h2></header>\n      <p class=\"muted small\">Each tile is one year (from Start of Spring, around 4 February). The filled dots show how well it suits you (three supportive, two mixed, one challenging); ! marks a clash, ● marks a year you have reviewed or noted. Tap a year to see it and its 12 months. Look back at years you remember to check how well the readings fit you.</p>",
+   "<h2 id=\"yH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sun\"></use></svg>流年规划</h2></header>\n      <p class=\"muted small\">每一格是一年（从立春开始，大约在2月4日）。实心点表示它适不适合你（三点为顺，两点为平，一点为逆）；! 表示有冲，● 表示你已复盘或做过笔记的年份。点一年查看那一年和它的12个月。回顾你记得的年份，检验解读准不准。</p>"
+  ],
+  [
+   "<h2 id=\"famH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-heart\"></use></svg>Partner and children timing <span class=\"zh\">婚姻与子女</span></h2></header>\n      <div id=\"fam\"></div>\n    ",
+   "<h2 id=\"famH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-heart\"></use></svg>婚姻与子女时机</h2></header>\n      <div id=\"fam\"></div>\n    "
+  ],
+  [
+   "<h2 id=\"mH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-moon\"></use></svg>Month by month <span class=\"zh\">流月</span></h2><span class=\"muted small\" id=\"mYear\"></span></header>\n      <p class=\"muted small\">",
+   "<h2 id=\"mH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-moon\"></use></svg>流月</h2><span class=\"muted small\" id=\"mYear\"></span></header>\n      <p class=\"muted small\">"
+  ],
+  [
+   "<h2 id=\"calH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-calendar\"></use></svg>Good days <span class=\"zh\">择日</span></h2></header>\n      <div class=\"ynav\"><button class=\"btn small\" type=\"button\" data-act=\"calPrev\"><svg class=\"ic\" aria-hidden=\"true\">",
+   "<h2 id=\"calH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-calendar\"></use></svg>择日</h2></header>\n      <div class=\"ynav\"><button class=\"btn small\" type=\"button\" data-act=\"calPrev\"><svg class=\"ic\" aria-hidden=\"true\">"
+  ],
+  [
+   "<h2 id=\"dirH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-compass\"></use></svg>Personal directions <span class=\"zh\">八宅命卦</span></h2></header>\n      <div id=\"dirs\"></div>\n      ",
+   "<h2 id=\"dirH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-compass\"></use></svg>个人方位</h2></header>\n      <div id=\"dirs\"></div>\n      "
+  ],
+  [
+   "<h2 id=\"stH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sparkle\"></use></svg>Special stars <span class=\"zh\">神煞</span></h2></header>\n      <p class=\"muted small\">Classic markers looked up from fixed tables using your day stem, year branch and day branch. Schools differ on which stars matter most.</p>",
+   "<h2 id=\"stH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sparkle\"></use></svg>神煞</h2></header>\n      <p class=\"muted small\">根据日干、年支和日支从固定表格查出的传统标记。各流派对哪些神煞最重要看法不同。</p>"
+  ],
+  [
+   "<h2 id=\"askH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sparkle\"></use></svg>Ask <span class=\"zh\">问一问</span></h2><button class=\"btn small\" type=\"button\" data-act=\"askClear\">Clear</button></header>\n      ",
+   "<h2 id=\"askH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sparkle\"></use></svg>问一问</h2><button class=\"btn small\" type=\"button\" data-act=\"askClear\">清空</button></header>\n      "
+  ],
+  [
+   "<h2 id=\"cpH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-venn\"></use></svg>Compare <span class=\"zh\">合盘</span></h2>\n      <div class=\"seg\" role=\"group\" aria-label=\"Compare mode\"><button type=\"button\" data-act=\"modePair\" id=\"modePair\" aria-pressed=\"true\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-venn\">",
+   "<h2 id=\"cpH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-venn\"></use></svg>合盘</h2>\n      <div class=\"seg\" role=\"group\" aria-label=\"合盘模式\"><button type=\"button\" data-act=\"modePair\" id=\"modePair\" aria-pressed=\"true\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-venn\">"
+  ],
+  [
+   "<use href=\"#i-heart\"></use></svg><span>Spouse</span><span class=\"zh\">夫妻</span></button>\n          <button type=\"button\" data-rel=\"family\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-people\"></use></svg><span>Family</span><span class=\"zh\">家人</span></button>\n          <button type=\"button\" data-rel=\"colleague\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-briefcase\"></use></svg><span>Colleague</span><span class=\"zh\">同事</span></button>\n          <button type=\"button\" data-rel=\"boss\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sliders\"></use></svg><span>Boss</span><span class=\"zh\">上下级</span></button>\n        </div>\n        ",
+   "<use href=\"#i-heart\"></use></svg><span>夫妻</span></button>\n          <button type=\"button\" data-rel=\"family\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-people\"></use></svg><span>家人</span></button>\n          <button type=\"button\" data-rel=\"colleague\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-briefcase\"></use></svg><span>同事</span></button>\n          <button type=\"button\" data-rel=\"boss\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sliders\"></use></svg><span>上司</span></button>\n        </div>\n        "
+  ],
+  [
+   "<h2 id=\"dynH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-people\"></use></svg>How you relate <span class=\"zh\">日主关系</span></h2></header><ul class=\"reasons\" id=\"dyn\"></ul></section>\n      ",
+   "<h2 id=\"dynH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-people\"></use></svg>你们怎么相处</h2></header><ul class=\"reasons\" id=\"dyn\"></ul></section>\n      "
+  ],
+  [
+   "<p class=\"muted small\">Your profiles stay the same whichever language you pick.</p>\n      <h3 style=\"font-size:.95rem;margin:8px 0 0\">Light or dark <span class=\"zh\">浅色或深色</span></h3>\n      <div class=\"seg modeseg keep\" id=\"modeSeg\" role=\"group\" aria-label=\"Light or dark\"><button type=\"button\" data-mode=\"auto\" aria-label=\"Auto: follow device\" title=\"Auto: follow device\"><svg class=\"mi\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>",
+   "<p class=\"muted small\">无论选择哪种语言，你的档案都一样。</p>\n      <h3 style=\"font-size:.95rem;margin:8px 0 0\">浅色或深色</h3>\n      <div class=\"seg modeseg keep\" id=\"modeSeg\" role=\"group\" aria-label=\"浅色或深色\"><button type=\"button\" data-mode=\"auto\" aria-label=\"自动：跟随设备\" title=\"自动：跟随设备\"><svg class=\"mi\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>"
+  ]
+ ]
+}

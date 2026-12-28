@@ -1,0 +1,16 @@
+{
+  "name": "bazi-profiles",
+  "private": true,
+  "description": "BaZi Profiles: source in src/, built site files in the repo root",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node src/test/test-calendar.js && node src/test/test-rules.js && node src/test/test-store.js && node src/test/test-timing.js"
+  },
+  "devDependencies": {
+    "acorn": "8.12.1",
+    "esbuild": "0.24.0",
+    "lunar-javascript": "1.8.2",
+    "prettier": "3.3.3",
+    "tyme4ts": "1.5.7"
+  }
+}

@@ -48,3 +48,12 @@ The source (`src/`) has test suites that run on every change, plus an optional c
 ## Credits and licence
 
 Pillars are cross-checked against [bazi-engine](https://github.com/David88666/bazi-engine) by Stillness Dao (MIT); no code from it is bundled. Calendar maths (solar terms, the sexagenary day cycle) comes from [lunar-javascript](https://github.com/6tail/lunar-javascript) by 6tail, MIT licence (see `LICENSE-lunar-javascript.txt`), bundled inside `index.html`. Reading rules and wording are original to this project. Compatibility scores use the author's own weighting and are a guide, not a verdict.
+
+## Source and build
+
+The site files in the repo root (`index.html`, `zh.html`, `sw.js`) are built from `src/`. Do not edit them by hand.
+
+- `npm install` once, then `npm run build` to rebuild the site files.
+- `npm test` runs the calendar, rules, storage and timing tests.
+- `src/js/` holds the modules: engine, rules, compat, store, timing, extras, app, shell.
+- `src/i18n/` holds the Chinese text tables used to build `zh.html`.
