@@ -5,7 +5,7 @@
 // nor zh-keep.json is reported as untranslated.
 import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
 const here = path.dirname(fileURLToPath(import.meta.url)), root = path.join(here, '..');
-const require = createRequire(process.env.TOOLS || '/home/claude/tools/'); const esbuild = require('esbuild');
+const require = createRequire(process.env.TOOLS || new URL('../', import.meta.url).pathname); const esbuild = require('esbuild');
 import { translate } from './tr.mjs';
 const rd = f => fs.readFileSync(path.join(here, f), 'utf8');
 const MODS = ['engine', 'rules', 'compat', 'store', 'timing', 'extras', 'app'];
