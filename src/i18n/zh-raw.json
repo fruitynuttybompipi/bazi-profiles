@@ -1126,18 +1126,6 @@
    "<h2 id=\"sH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-scale\"></use></svg>日主</h2></header>\n      <div id=\"sHead\"></div>\n      "
   ],
   [
-   "<h2 id=\"iH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-link\"></use></svg>Interactions in the chart <span class=\"zh\">刑冲合害</span></h2></header>\n      <p class=\"muted small\">Solid lines are harmonies, dashed lines are tensions. Each one links two parts of your life: year = family and social life, month = career, day = you and your relationship, hour = children and later life.</p>",
-   "<h2 id=\"iH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-link\"></use></svg>命局中的刑冲合害</h2></header>\n      <p class=\"muted small\">实线是合，虚线是冲刑害。每一条都连接你生活的两个方面：年柱 = 家庭与社交，月柱 = 事业，日柱 = 你和你的感情，时柱 = 子女与晚年。</p>"
-  ],
-  [
-   "<h2 id=\"eH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-cycle\"></use></svg>Five elements <span class=\"zh\">五行生克</span></h2>\n      <p class=\"muted small\">Your own element is marked YOU. Every other element plays one role for you: it feeds you, you feed it, you control it, or it controls you. Solid arrows feed (生), dashed arrows control (克). Tap an element to see what it means for you, how much of it you have, and whether it helps.</p>\n      ",
-   "<h2 id=\"eH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-cycle\"></use></svg>五行</h2>\n      <p class=\"muted small\">标着“你”的是你自己的五行。其他每个五行对你都扮演一个角色：生你、你生它、你克它，或克你。实线箭头表示生，虚线箭头表示克。点一个五行，看看它对你意味着什么、你有多少，以及它是否对你有帮助。</p>\n      "
-  ],
-  [
-   "<h2 id=\"planH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-target\"></use></svg>Your action plan <span class=\"zh\">行动指南</span></h2>\n      <div id=\"plan\"></div>\n    </section>",
-   "<h2 id=\"planH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-target\"></use></svg>行动指南</h2>\n      <div id=\"plan\"></div>\n    </section>"
-  ],
-  [
    "<h2 id=\"tlH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-calendar\"></use></svg>Ten-year luck <span class=\"zh\">大运</span></h2>\n      <p class=\"muted small\" id=\"tlHint\">Each tile is a 10-year period. The filled dots show how well it suits you (three supportive, two mixed, one challenging). Tap one for details.</p>\n      ",
    "<h2 id=\"tlH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-calendar\"></use></svg>大运</h2>\n      <p class=\"muted small\" id=\"tlHint\">每一格是十年。实心点表示它适不适合你（三点为顺，两点为平，一点为逆）。点一格看详情。</p>\n      "
   ],
@@ -1158,12 +1146,24 @@
    "<h2 id=\"calH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-calendar\"></use></svg>择日</h2></header>\n      <div class=\"ynav\"><button class=\"btn small\" type=\"button\" data-act=\"calPrev\"><svg class=\"ic\" aria-hidden=\"true\">"
   ],
   [
-   "<h2 id=\"dirH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-compass\"></use></svg>Personal directions <span class=\"zh\">八宅命卦</span></h2></header>\n      <div id=\"dirs\"></div>\n      ",
-   "<h2 id=\"dirH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-compass\"></use></svg>个人方位</h2></header>\n      <div id=\"dirs\"></div>\n      "
+   "<h2 id=\"iH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-link\"></use></svg>Interactions in the chart <span class=\"zh\">刑冲合害</span></h2></header>\n      <p class=\"muted small\">Solid lines are harmonies, dashed lines are tensions. Each one links two parts of your life: year = family and social life, month = career, day = you and your relationship, hour = children and later life.</p>",
+   "<h2 id=\"iH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-link\"></use></svg>命局中的刑冲合害</h2></header>\n      <p class=\"muted small\">实线是合，虚线是冲刑害。每一条都连接你生活的两个方面：年柱 = 家庭与社交，月柱 = 事业，日柱 = 你和你的感情，时柱 = 子女与晚年。</p>"
+  ],
+  [
+   "<h2 id=\"eH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-cycle\"></use></svg>Five elements <span class=\"zh\">五行生克</span></h2>\n      <p class=\"muted small\">Your own element is marked YOU. Every other element plays one role for you: it feeds you, you feed it, you control it, or it controls you. Solid arrows feed (生), dashed arrows control (克). Tap an element to see what it means for you, how much of it you have, and whether it helps.</p>\n      ",
+   "<h2 id=\"eH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-cycle\"></use></svg>五行</h2>\n      <p class=\"muted small\">标着“你”的是你自己的五行。其他每个五行对你都扮演一个角色：生你、你生它、你克它，或克你。实线箭头表示生，虚线箭头表示克。点一个五行，看看它对你意味着什么、你有多少，以及它是否对你有帮助。</p>\n      "
+  ],
+  [
+   "<h2 id=\"planH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-target\"></use></svg>Your action plan <span class=\"zh\">行动指南</span></h2>\n      <div id=\"plan\"></div>\n    </section>",
+   "<h2 id=\"planH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-target\"></use></svg>行动指南</h2>\n      <div id=\"plan\"></div>\n    </section>"
   ],
   [
    "<h2 id=\"stH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sparkle\"></use></svg>Special stars <span class=\"zh\">神煞</span></h2></header>\n      <p class=\"muted small\">Classic markers looked up from fixed tables using your day stem, year branch and day branch. Schools differ on which stars matter most.</p>",
    "<h2 id=\"stH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sparkle\"></use></svg>神煞</h2></header>\n      <p class=\"muted small\">根据日干、年支和日支从固定表格查出的传统标记。各流派对哪些神煞最重要看法不同。</p>"
+  ],
+  [
+   "<h2 id=\"dirH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-compass\"></use></svg>Personal directions <span class=\"zh\">八宅命卦</span></h2></header>\n      <div id=\"dirs\"></div>\n      ",
+   "<h2 id=\"dirH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-compass\"></use></svg>个人方位</h2></header>\n      <div id=\"dirs\"></div>\n      "
   ],
   [
    "<h2 id=\"askH\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-sparkle\"></use></svg>Ask <span class=\"zh\">问一问</span></h2><button class=\"btn small\" type=\"button\" data-act=\"askClear\">Clear</button></header>\n      ",

@@ -94,3 +94,6 @@ If "likely" years have the event clearly more often than the base rate, that are
 - The source is now readable in `src/`, with a build script and tests.
 - Pillars are cross-checked against a third independent calendar library.
 - A dead CSS class in the interactions list was removed.
+- The person page now puts the prediction sections first: Ten-year luck, Year planner, Partner and children timing, Month by month, Good days and How well the readings fit, right after Day Master. They open by default. Personal directions moved to the end.
+- English: headings like "Mind · …" and "Season · …" keep their separator dot.
+- Chinese: the nayin and Fetal origin lines no longer repeat the same characters.

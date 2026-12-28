@@ -56,4 +56,4 @@ The site files in the repo root (`index.html`, `zh.html`, `sw.js`) are built fro
 - `npm install` once, then `npm run build` to rebuild the site files.
 - `npm test` runs the calendar, rules, storage and timing tests.
 - `src/js/` holds the modules: engine, rules, compat, store, timing, extras, app, shell.
-- `src/i18n/` holds the Chinese text tables used to build `zh.html`.
+- `src/i18n/` holds the Chinese text tables used to build `zh.html`. `patches.json` holds small fixes applied after translation; use it when a code edit would break the tables.

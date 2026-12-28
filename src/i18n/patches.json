@@ -1,0 +1,22 @@
+{
+ "en": {
+  "app": [
+   [
+    "${fo.nayin.name} <span class=\"zh\">${fo.nayin.zh}</span>.",
+    "${fo.nayin.name}<span class=\"zh\"> ${fo.nayin.zh}</span>."
+   ]
+  ]
+ },
+ "zh": {
+  "app": [
+   [
+    "row(\"纳音\",`<span class=\"zh\">${n.zh}</span> ${n.name}`)",
+    "row(\"纳音\",n.zh)"
+   ],
+   [
+    "<span class=\"zh\">${fo.zh}</span> ${fo.label} · ${fo.nayin.name} <span class=\"zh\">${fo.nayin.zh}</span>。",
+    "${fo.zh} · ${fo.nayin.zh}。"
+   ]
+  ]
+ }
+}

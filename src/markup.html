@@ -159,7 +159,6 @@
       <p class="muted small">The birth time is unknown, so here are all 12 possible hour pillars. Read the traits and later-life themes, compare them with what you know about this person, and pick the closest. The choice is saved as an estimate and can be changed any time.</p>
       <div class="hours" id="hours"></div>
     </section>
-
     <section class="card" aria-labelledby="sH">
       <header><h2 id="sH"><svg class="ic" aria-hidden="true"><use href="#i-scale"></use></svg>Day Master <span class="zh">日主</span></h2></header>
       <div id="sHead"></div>
@@ -177,28 +176,6 @@
         <p class="muted small" id="sMethod"></p>
       </details>
     </section>
-
-    <div id="cards" style="display:grid;gap:18px"></div>
-
-    <section class="card" aria-labelledby="iH">
-      <header><h2 id="iH"><svg class="ic" aria-hidden="true"><use href="#i-link"></use></svg>Interactions in the chart <span class="zh">刑冲合害</span></h2></header>
-      <p class="muted small">Solid lines are harmonies, dashed lines are tensions. Each one links two parts of your life: year = family and social life, month = career, day = you and your relationship, hour = children and later life.</p>
-      <ul class="reasons" id="inter"></ul>
-    </section>
-
-    <section class="card" aria-labelledby="eH">
-      <h2 id="eH"><svg class="ic" aria-hidden="true"><use href="#i-cycle"></use></svg>Five elements <span class="zh">五行生克</span></h2>
-      <p class="muted small">Your own element is marked YOU. Every other element plays one role for you: it feeds you, you feed it, you control it, or it controls you. Solid arrows feed (生), dashed arrows control (克). Tap an element to see what it means for you, how much of it you have, and whether it helps.</p>
-      <div class="wheel" id="wheel"></div>
-      <div id="wheelInfo" class="info" hidden></div>
-      <h3 style="font-size:.95rem;margin-top:4px">How much of each</h3>
-      <div class="bars" id="bars"></div>
-    </section>
-    <section class="card plan" aria-labelledby="planH">
-      <h2 id="planH"><svg class="ic" aria-hidden="true"><use href="#i-target"></use></svg>Your action plan <span class="zh">行动指南</span></h2>
-      <div id="plan"></div>
-    </section>
-
     <section class="card" aria-labelledby="tlH">
       <h2 id="tlH"><svg class="ic" aria-hidden="true"><use href="#i-calendar"></use></svg>Ten-year luck <span class="zh">大运</span></h2>
       <p class="muted small" id="tlHint">Each tile is a 10-year period. The filled dots show how well it suits you (three supportive, two mixed, one challenging). Tap one for details.</p>
@@ -210,8 +187,6 @@
         <div class="scroll"><table id="luck"></table></div>
       </details>
     </section>
-
-
     <section class="card" aria-labelledby="yH">
       <header><h2 id="yH"><svg class="ic" aria-hidden="true"><use href="#i-sun"></use></svg>Year planner <span class="zh">流年</span></h2></header>
       <p class="muted small">Each tile is one year (from Start of Spring, around 4 February). The filled dots show how well it suits you (three supportive, two mixed, one challenging); ! marks a clash, ● marks a year you have reviewed or noted. Tap a year to see it and its 12 months. Look back at years you remember to check how well the readings fit you.</p>
@@ -219,7 +194,6 @@
       <div class="ystrip" id="ystrip"></div>
       <div class="ydetail" id="ydetail"></div>
     </section>
-
     <section class="card" aria-labelledby="famH">
       <header><h2 id="famH"><svg class="ic" aria-hidden="true"><use href="#i-heart"></use></svg>Partner and children timing <span class="zh">婚姻与子女</span></h2></header>
       <div id="fam"></div>
@@ -230,13 +204,6 @@
       <div class="mglance" id="mglance"></div>
       <div class="months" id="months"></div>
     </section>
-
-    <section class="card" aria-labelledby="accH">
-      <header><h2 id="accH"><svg class="ic" aria-hidden="true"><use href="#i-target"></use></svg>How well the readings fit</h2><span class="muted small" id="accN"></span></header>
-      <p class="muted small">Open a past year in the Year planner and tick what actually happened. The app compares it with what the rules expected, area by area and signal by signal.</p>
-      <div id="acc"></div>
-    </section>
-
     <section class="card" aria-labelledby="calH">
       <header><h2 id="calH"><svg class="ic" aria-hidden="true"><use href="#i-calendar"></use></svg>Good days <span class="zh">择日</span></h2></header>
       <div class="ynav"><button class="btn small" type="button" data-act="calPrev"><svg class="ic" aria-hidden="true"><use href="#i-back"></use></svg>Earlier</button><b id="calMonth"></b><button class="btn small" type="button" data-act="calNext">Later<svg class="ic" aria-hidden="true"><use href="#i-chev"></use></svg></button></div>
@@ -245,22 +212,43 @@
       <div id="dayInfo" class="info" hidden></div>
       <p class="muted small">Day choice is the least certain reading here: it uses this person's chart, clashes and helpful elements, not a full almanac 通书. Use it to avoid clash days, not to promise a lucky one.</p>
     </section>
-
-    <section class="card" aria-labelledby="dirH">
-      <header><h2 id="dirH"><svg class="ic" aria-hidden="true"><use href="#i-compass"></use></svg>Personal directions <span class="zh">八宅命卦</span></h2></header>
-      <div id="dirs"></div>
-      <p class="muted small">From the Eight Mansions 八宅 system, a different school from BaZi, worked out from birth year and gender. Useful for desk and bed placement.</p>
+    <section class="card" aria-labelledby="accH">
+      <header><h2 id="accH"><svg class="ic" aria-hidden="true"><use href="#i-target"></use></svg>How well the readings fit</h2><span class="muted small" id="accN"></span></header>
+      <p class="muted small">Open a past year in the Year planner and tick what actually happened. The app compares it with what the rules expected, area by area and signal by signal.</p>
+      <div id="acc"></div>
+    </section>
+    <section class="card" aria-labelledby="iH">
+      <header><h2 id="iH"><svg class="ic" aria-hidden="true"><use href="#i-link"></use></svg>Interactions in the chart <span class="zh">刑冲合害</span></h2></header>
+      <p class="muted small">Solid lines are harmonies, dashed lines are tensions. Each one links two parts of your life: year = family and social life, month = career, day = you and your relationship, hour = children and later life.</p>
+      <ul class="reasons" id="inter"></ul>
+    </section>
+    <section class="card" aria-labelledby="eH">
+      <h2 id="eH"><svg class="ic" aria-hidden="true"><use href="#i-cycle"></use></svg>Five elements <span class="zh">五行生克</span></h2>
+      <p class="muted small">Your own element is marked YOU. Every other element plays one role for you: it feeds you, you feed it, you control it, or it controls you. Solid arrows feed (生), dashed arrows control (克). Tap an element to see what it means for you, how much of it you have, and whether it helps.</p>
+      <div class="wheel" id="wheel"></div>
+      <div id="wheelInfo" class="info" hidden></div>
+      <h3 style="font-size:.95rem;margin-top:4px">How much of each</h3>
+      <div class="bars" id="bars"></div>
     </section>
 
+    <div id="cards" style="display:grid;gap:18px"></div>
+    <section class="card plan" aria-labelledby="planH">
+      <h2 id="planH"><svg class="ic" aria-hidden="true"><use href="#i-target"></use></svg>Your action plan <span class="zh">行动指南</span></h2>
+      <div id="plan"></div>
+    </section>
     <section class="card" aria-labelledby="stH">
       <header><h2 id="stH"><svg class="ic" aria-hidden="true"><use href="#i-sparkle"></use></svg>Special stars <span class="zh">神煞</span></h2></header>
       <p class="muted small">Classic markers looked up from fixed tables using your day stem, year branch and day branch. Schools differ on which stars matter most.</p>
       <ul class="reasons" id="stars"></ul>
     </section>
-
     <section class="card" aria-labelledby="nH" id="notesCard">
       <h2 id="nH"><svg class="ic" aria-hidden="true"><use href="#i-note"></use></svg>Notes</h2>
       <div class="notesbox" id="notesText"></div>
+    </section>
+    <section class="card" aria-labelledby="dirH">
+      <header><h2 id="dirH"><svg class="ic" aria-hidden="true"><use href="#i-compass"></use></svg>Personal directions <span class="zh">八宅命卦</span></h2></header>
+      <div id="dirs"></div>
+      <p class="muted small">From the Eight Mansions 八宅 system, a different school from BaZi, worked out from birth year and gender. Useful for desk and bed placement.</p>
     </section>
   </main>
 

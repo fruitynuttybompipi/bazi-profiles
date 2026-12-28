@@ -1054,7 +1054,7 @@
       ($("notesText").textContent = p.notes);
   }
   let lastReading = null;
-  const FOLD_DEFAULT = ["iH", "eH", "tlH", "yH", "famH", "mH", "accH", "calH", "dirH", "stH"];
+  const FOLD_DEFAULT = ["iH", "eH", "famH", "accH", "dirH", "stH"];
   let foldPref = {};
   try {
     foldPref = JSON.parse(localStorage.getItem("bazi.fold.v1") || "{}") || {};
@@ -4018,9 +4018,13 @@
           .sort((a, b) => b.length - a.length),
       strip = (t) =>
         t
+          .replace(/\s*·\s*(?=[㐀-鿿]+\s*$)|(?<=[㐀-鿿])\s*·\s*(?=[㐀-鿿])/g, " ")
+          .replace(/^(\s*[㐀-鿿]+)\s*·\s*/, "$1 ")
+          .replace(/\s*·\s*$/, "")
           .replace(/[㐀-鿿·，：；、（）]+/g, (run) => {
             const c = [...run.replace(/[·，：；、（）]/g, "")];
-            return c.length && c.every((x) => PY[x]) ? " " + c.map((x) => PY[x]).join(" ") + " " : " ";
+            if (!c.length) return run === "·" ? run : " "; // a lone separator dot is English punctuation too
+            return c.every((x) => PY[x]) ? " " + c.map((x) => PY[x]).join(" ") + " " : " ";
           })
           .replace(/\(\s*\)|\[\s*\]/g, "")
           .replace(/\(\s+/g, "(")

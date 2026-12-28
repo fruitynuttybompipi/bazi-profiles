@@ -18,6 +18,12 @@ const mods = {}; for (const m of MODS) mods[m] = await js(rd(`js/${m}.js`));
 const missing = new Set(), WORDS = /[A-Za-z]{2,}[^A-Za-z]+[A-Za-z]{2,}/;
 const chk = (txt) => { if (WORDS.test(txt) && !(txt in Z.table) && !KEEP.has(txt) && !Object.values(Z.occurrences).some(o => txt in o)) missing.add(txt); };
 const left = [], zmods = {}; for (const m of MODS) zmods[m] = translate(mods[m], m, Z, RAW, left);
+// i18n/patches.json: small fixes to the built module text, {lang: {module: [[from, to], ...]}}, applied after
+// translation so the token tables stay valid. Each "from" must occur exactly once.
+const PATCH = JSON.parse(rd('i18n/patches.json'));
+const patch = (M, lang) => { for (const [m, list] of Object.entries(PATCH[lang] || {})) for (const [a, b] of list) {
+  const n = M[m].split(a).length - 1; if (n !== 1) throw new Error(`patch ${lang}/${m}: found ${n} times: ${a.slice(0, 80)}`); M[m] = M[m].replace(a, () => b); } };
+patch(zmods, 'zh'); patch(mods, 'en');
 const markup = rd('markup.html'), zmarkup = translate(markup, 'markup', Z, RAW, left); left.forEach(chk);
 const fill = (mk, M) => MODS.reduce((s, m) => s.replace(`%%${m.toUpperCase()}%%`, () => '<script>' + M[m] + '</script>'), mk);
 const mix = fill(markup, mods), zh = fill(zmarkup, zmods);
